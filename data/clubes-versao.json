@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T12:00:00.000Z",
+ "atualizado": "2026-11-30T09:30:00.000Z",
  "indisponiveis": {
   "1div": [
    "Alice Miranda Cunha",
@@ -187,7 +187,7 @@
      },
      {
       "lugar": 9,
-      "nome": "Paulo Bernardo, GONCALVES",
+      "nome": "Bernardo Paulo, GONCALVES",
       "clube": "União Piedense",
       "tempo": "4:08.12",
       "pts": 16.0,
@@ -314,8 +314,1592 @@
       "estado": "OK"
      }
     ],
-    "fonte": "PDF · PointScore1.pdf (1.ª sessão)",
-    "em": "2026-11-28T11:49:00.000Z"
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "200m Mariposa": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Miguel Freitas, OVIEDO",
+      "clube": "Aac",
+      "tempo": "1:58.98",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "David Ferreira, RELVAS",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "2:04.15",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Tomas Pascoal, FERREIRA",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "2:05.76",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Pedro Souza, SILVA",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "2:06.84",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Guilherme Costa, SOARES",
+      "clube": "Vilacondense",
+      "tempo": "2:06.89",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Guilherme Pereira, NOVAIS",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "2:07.61",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Tomas Rocha, DORES",
+      "clube": "Colegio Efanor",
+      "tempo": "2:08.80",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Luis Filipe, CARVALHO",
+      "clube": "Clube Naval Povoense",
+      "tempo": "2:08.81",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Jose Miguel, MARQUES",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "2:09.28",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Joao Baixinho, ROXO",
+      "clube": "União Piedense",
+      "tempo": "2:09.79",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Joao Coelho, CASTRO",
+      "clube": "Sporting de Espinho",
+      "tempo": "2:09.90",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Antonio Antunes, JORGE",
+      "clube": "Alcobaca",
+      "tempo": "2:10.43",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Ivan Vazquez, MACIAS",
+      "clube": "Cnol",
+      "tempo": "2:11.45",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Luis Galvao, GOUVEIA",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "2:12.02",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Tomas Carvalhinho, RIBEIRO",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "2:12.69",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Rodrigo Canedo, SANTOS",
+      "clube": "Nacional de Natação",
+      "tempo": "2:12.87",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Rodrigo Reis, RODRIGUES",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "2:13.12",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Rodrigo Onofre, MATOS",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "2:13.24",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Goncalo Paiva, CARDOSO",
+      "clube": "Fluvial Portuense",
+      "tempo": "2:13.37",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Tomas Filipe, FERREIRA",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "2:14.07",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Miguel Tomas, GOMES",
+      "clube": "Cnac",
+      "tempo": "2:14.20",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Tiago Miguel, COSTA",
+      "clube": "Portinado",
+      "tempo": "2:14.24",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Rodrigo Mitreiro, TORRES",
+      "clube": "Aquatico Pacense",
+      "tempo": "2:15.44",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 24,
+      "nome": "Santiago Teixeira, GARCIA",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "2:57.05",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "1500m Livres": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Andre Bernardes, FERREIRA",
+      "clube": "Fluvial Portuense",
+      "tempo": "16:09.97",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Bernardo Paulo, GONCALVES",
+      "clube": "União Piedense",
+      "tempo": "16:11.69",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Rodrigo Onofre, MATOS",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "16:30.34",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Paulo, KOT",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "16:36.86",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Hugo Ferreira, SILVA",
+      "clube": "Aac",
+      "tempo": "16:42.58",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Alexandre Ramos, GONCALVES",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "16:51.56",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Mateus Medeiros, RAPOSO",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "16:56.33",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Dinis Goncalves, ARAUJO",
+      "clube": "Cnac",
+      "tempo": "16:58.95",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Martim Machado, SILVA",
+      "clube": "Clube Naval Povoense",
+      "tempo": "17:07.43",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Santiago Marques, GOMES",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "17:08.58",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Rodrigo Cardoso, TOMAS",
+      "clube": "Alcobaca",
+      "tempo": "17:09.23",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Rodrigo Canedo, SANTOS",
+      "clube": "Nacional de Natação",
+      "tempo": "17:09.49",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Pedro Cerejo, CARVALHO",
+      "clube": "Vilacondense",
+      "tempo": "17:09.92",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Ricardo Jorge, JESUS",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "17:11.82",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Marco Antonio, CASTRO",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "17:21.07",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Bernardo Bento, DINIS",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "17:26.64",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Martim Jorge, CARDOSO",
+      "clube": "Aquatico Pacense",
+      "tempo": "17:28.84",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Manuel Gomes, ALMEIDA",
+      "clube": "Colegio Efanor",
+      "tempo": "17:32.42",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Diogo Filipe, CARDOSO",
+      "clube": "Cnol",
+      "tempo": "17:35.08",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Guilherme Rodrigues, CABRAL",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "17:37.28",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Rodrigo Teixeira, PINTO",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "17:37.82",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Pedro Afonso, LOPES",
+      "clube": "Portinado",
+      "tempo": "17:49.70",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Filipe Antonio, COUTO",
+      "clube": "Sporting de Espinho",
+      "tempo": "18:21.86",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 24,
+      "nome": "Santiago Teixeira, GARCIA",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "18:58.90",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "200m Livres": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Santiago Agostinho, PARREIRA",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "1:50.15",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Lucas Pereira, BASTOS",
+      "clube": "Cnac",
+      "tempo": "1:51.30",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Joao Ferreira, MARQUES",
+      "clube": "Aac",
+      "tempo": "1:53.36",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Eduardo Pires, SILVA",
+      "clube": "Vilacondense",
+      "tempo": "1:53.93",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Filipe Silva, RIBEIRO",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "1:54.41",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Bernardo Paulo, GONCALVES",
+      "clube": "União Piedense",
+      "tempo": "1:54.67",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Jose Moutinho, VALENTE",
+      "clube": "Fluvial Portuense",
+      "tempo": "1:54.71",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Guilherme Meireles, MARRAZES",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "1:54.84",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Vasco Alexandre, MARTINS",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "1:54.98",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Ricardo Filipe, ROCHA",
+      "clube": "Aquatico Pacense",
+      "tempo": "1:55.17",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Joao Nuno, GASPAR",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "1:55.62",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Eduardo Miguel, LIMA",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "1:55.80",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Guilherme Romeira, PINTO",
+      "clube": "Sporting de Espinho",
+      "tempo": "1:56.60",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Joao Tomas, NUNES",
+      "clube": "Cnol",
+      "tempo": "1:56.72",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Diogo Borges, PORTELA",
+      "clube": "Colegio Efanor",
+      "tempo": "1:56.98",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Joao Cruz, CASTRO",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "1:57.39",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Alexandre Ramos, GONCALVES",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "1:57.87",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Goncalo Zamith, PASSOS",
+      "clube": "Clube Naval Povoense",
+      "tempo": "1:59.17",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Rodrigo Cardoso, TOMAS",
+      "clube": "Alcobaca",
+      "tempo": "1:59.17",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Rodrigo Ribeiro, GOMES",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "1:59.76",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Jose Pedro, SALVADINHO",
+      "clube": "Nacional de Natação",
+      "tempo": "1:59.81",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Joao Terceiro, LOPES",
+      "clube": "Portinado",
+      "tempo": "2:01.70",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Joao Jesus, CRESPO",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "2:03.63",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 24,
+      "nome": "Rodrigo Coutinho, MORAIS",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "2:18.10",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "400m Estilos": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Lucas Pereira, BASTOS",
+      "clube": "Cnac",
+      "tempo": "4:23.29",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Leonardo Jose, CRUZ",
+      "clube": "Alcobaca",
+      "tempo": "4:29.00",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Guilherme Costa, SOARES",
+      "clube": "Vilacondense",
+      "tempo": "4:29.62",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Gil Afonso, RODRIGUES",
+      "clube": "Fluvial Portuense",
+      "tempo": "4:29.64",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Rui Silva, PEREIRA",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "4:31.32",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "David Ferreira, RELVAS",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "4:32.86",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Guilherme Pereira, NOVAIS",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "4:36.12",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Miguel Salomao, TRISTAO",
+      "clube": "Portinado",
+      "tempo": "4:37.05",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Samuel Dinis, MAIA",
+      "clube": "Aac",
+      "tempo": "4:37.79",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Martim Machado, SILVA",
+      "clube": "Clube Naval Povoense",
+      "tempo": "4:42.49",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Gustavo Rolim, FERNANDES",
+      "clube": "Colegio Efanor",
+      "tempo": "4:46.73",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Rafael Pires, PARENTE",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "4:47.67",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Ricardo Jorge, JESUS",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "4:48.95",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Jose Pedro, SALVADINHO",
+      "clube": "Nacional de Natação",
+      "tempo": "4:49.45",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Dinis Valente, ROCHA",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "4:50.66",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Guilherme Rodrigues, CABRAL",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "4:51.79",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Santiago Marques, GOMES",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "4:51.99",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Rodrigo Reis, RODRIGUES",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "4:53.03",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Ricardo Lourenco, FERREIRA",
+      "clube": "Sporting de Espinho",
+      "tempo": "5:02.39",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Martim Jorge, CARDOSO",
+      "clube": "Aquatico Pacense",
+      "tempo": "5:03.19",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Duarte Santos, MATEUS",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "5:08.45",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Luis Galvao, GOUVEIA",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "5:15.77",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Rafael Alexndre, FIGUEIREDO",
+      "clube": "União Piedense",
+      "tempo": "5:20.15",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": null,
+      "nome": "Diogo Filipe, CARDOSO",
+      "clube": "Cnol",
+      "tempo": null,
+      "pts": 0.0,
+      "estado": "DSQ"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "200m Estilos": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Leonardo Jose, CRUZ",
+      "clube": "Alcobaca",
+      "tempo": "2:03.46",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Gil Afonso, RODRIGUES",
+      "clube": "Fluvial Portuense",
+      "tempo": "2:06.51",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "David Ferreira, RELVAS",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "2:06.53",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Guilherme Costa, SOARES",
+      "clube": "Vilacondense",
+      "tempo": "2:07.66",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Rui Silva, PEREIRA",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "2:08.70",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Miguel Salomao, TRISTAO",
+      "clube": "Portinado",
+      "tempo": "2:09.46",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Tomas Rocha, DORES",
+      "clube": "Colegio Efanor",
+      "tempo": "2:09.61",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "David Xavier, ALMEIDA",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "2:10.30",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Jose Pedro, SAMPAIO",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "2:11.91",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Guilherme Costa, REBELO",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "2:11.97",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Joaquim Agra, MERUJE",
+      "clube": "Aac",
+      "tempo": "2:12.05",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Sergio Daniel, ARAUJO",
+      "clube": "Clube Naval Povoense",
+      "tempo": "2:12.33",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Jose Miguel, MARQUES",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "2:12.46",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Miguel Tomas, GOMES",
+      "clube": "Cnac",
+      "tempo": "2:14.52",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Paulo Rodrigues, ALVES",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "2:14.63",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Matias Matos, DUARTE",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "2:14.98",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Jose Pedro, SALVADINHO",
+      "clube": "Nacional de Natação",
+      "tempo": "2:15.22",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Tiago Daniel, GONCALVES",
+      "clube": "Aquatico Pacense",
+      "tempo": "2:18.10",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Ivan Vazquez, MACIAS",
+      "clube": "Cnol",
+      "tempo": "2:18.28",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Tomes Pargana, MENDES",
+      "clube": "União Piedense",
+      "tempo": "2:23.39",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Ricardo Lourenco, FERREIRA",
+      "clube": "Sporting de Espinho",
+      "tempo": "2:23.67",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Tiago Filipe, SAPATA",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "2:30.09",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": null,
+      "nome": "Bernardo Magalhaes, MACHADO",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": null,
+      "pts": 0.0,
+      "estado": "DSQ"
+     },
+     {
+      "lugar": null,
+      "nome": "Dinis Valente, ROCHA",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": null,
+      "pts": 0.0,
+      "estado": "DSQ"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "100m Bruços": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "David Xavier, ALMEIDA",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "1:04.04",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Joao Simons, CUNHA",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "1:04.15",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Andre Magalhaes, MOURA",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "1:04.22",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Alexandre Moreira, DOURADO",
+      "clube": "Clube Naval Povoense",
+      "tempo": "1:04.50",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Afonso Martim, GOUVEIA",
+      "clube": "Aac",
+      "tempo": "1:04.69",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Joao Pedro, ANTONIO",
+      "clube": "Portinado",
+      "tempo": "1:04.76",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Vitor Samuel, ROCHA",
+      "clube": "Aquatico Pacense",
+      "tempo": "1:04.93",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Pedro Roque, IGREJA",
+      "clube": "Vilacondense",
+      "tempo": "1:05.11",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Rodrigo Manuel, ROCHA",
+      "clube": "Sporting de Espinho",
+      "tempo": "1:05.36",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Pedro Maria, BESSA",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "1:05.62",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Vicente Henriques, VAZ",
+      "clube": "Cnol",
+      "tempo": "1:05.74",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Daniel, TSYKAL",
+      "clube": "Alcobaca",
+      "tempo": "1:05.77",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Daniel Luis, MENDES",
+      "clube": "União Piedense",
+      "tempo": "1:06.10",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Diego Felipe, SANTOS",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "1:07.35",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Afonso Ferreira, REIS",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "1:07.70",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Joao Ventura, PAIS",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "1:07.74",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Ruben Goncalo, ALONSO",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "1:08.15",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Erik Anthony, HOWLAND",
+      "clube": "Fluvial Portuense",
+      "tempo": "1:08.68",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Hugo Miguel, SANTOS",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "1:08.77",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Rodrigo Cerquido, PEREIRA",
+      "clube": "Colegio Efanor",
+      "tempo": "1:09.29",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Luis Goncalves, PEREIRA",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "1:10.81",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Martim Oliveira, DIAS",
+      "clube": "Cnac",
+      "tempo": "1:10.94",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Guilherme Valente, PEREIRA",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "1:12.78",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": null,
+      "nome": "Nathaniel Asher, OPPENHEIM",
+      "clube": "Nacional de Natação",
+      "tempo": null,
+      "pts": 0.0,
+      "estado": "DSQ"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "50m Bruços": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Miguel Freitas, MARQUES",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "28.61",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Nathaniel Asher, OPPENHEIM",
+      "clube": "Nacional de Natação",
+      "tempo": "28.81",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Vicente Henriques, VAZ",
+      "clube": "Cnol",
+      "tempo": "29.32",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Joao Simons, CUNHA",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "29.38",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Pedro Roque, IGREJA",
+      "clube": "Vilacondense",
+      "tempo": "29.52",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Afonso Martim, GOUVEIA",
+      "clube": "Aac",
+      "tempo": "29.58",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Joao Pedro, ANTONIO",
+      "clube": "Portinado",
+      "tempo": "29.60",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Vitor Samuel, ROCHA",
+      "clube": "Aquatico Pacense",
+      "tempo": "29.66",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Joao Ventura, PAIS",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "29.86",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Daniel Luis, MENDES",
+      "clube": "União Piedense",
+      "tempo": "29.89",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Rodrigo Manuel, ROCHA",
+      "clube": "Sporting de Espinho",
+      "tempo": "29.89",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Pedro Afonso, PROTETI",
+      "clube": "Fluvial Portuense",
+      "tempo": "29.97",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Alexandre Moreira, DOURADO",
+      "clube": "Clube Naval Povoense",
+      "tempo": "30.02",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Joao Santos, ALMEIDA",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "30.06",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Dinis Miranda, DIOGO",
+      "clube": "Cnac",
+      "tempo": "30.12",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Andre Magalhaes, MOURA",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "30.14",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Bruno Rafael, MACHADO",
+      "clube": "Colegio Efanor",
+      "tempo": "30.37",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Diego Felipe, SANTOS",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "30.85",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Hugo Miguel, SANTOS",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "31.41",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Afonso Ferreira, REIS",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "31.42",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Ruben Goncalo, ALONSO",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "31.50",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Diogo Coelho, JORDAO",
+      "clube": "Alcobaca",
+      "tempo": "32.00",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Luis Goncalves, PEREIRA",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "32.26",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 24,
+      "nome": "Tiago Pinheiro, CARRANCA",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "32.87",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "200m Bruços": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Gil Afonso, RODRIGUES",
+      "clube": "Fluvial Portuense",
+      "tempo": "2:17.61",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Leonardo Jose, CRUZ",
+      "clube": "Alcobaca",
+      "tempo": "2:18.00",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Nathaniel Asher, OPPENHEIM",
+      "clube": "Nacional de Natação",
+      "tempo": "2:19.07",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Tomas Macedo, EUSEBIO",
+      "clube": "Vilacondense",
+      "tempo": "2:21.07",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Joaquim Agra, MERUJE",
+      "clube": "Aac",
+      "tempo": "2:22.19",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Alexandre Moreira, DOURADO",
+      "clube": "Clube Naval Povoense",
+      "tempo": "2:22.20",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Rui Silva, PEREIRA",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "2:22.20",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Joao Pedro, ANTONIO",
+      "clube": "Portinado",
+      "tempo": "2:23.16",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "David Xavier, ALMEIDA",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "2:23.71",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Joao Simons, CUNHA",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "2:24.59",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Jose Miguel, MARQUES",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "2:25.87",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Diego Felipe, SANTOS",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "2:25.97",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Rodrigo Manuel, ROCHA",
+      "clube": "Sporting de Espinho",
+      "tempo": "2:26.55",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Ruben Goncalo, ALONSO",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "2:28.71",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Dinis Valente, ROCHA",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "2:29.36",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Daniel Luis, MENDES",
+      "clube": "União Piedense",
+      "tempo": "2:29.49",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Vicente Henriques, VAZ",
+      "clube": "Cnol",
+      "tempo": "2:29.49",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Gustavo Rolim, FERNANDES",
+      "clube": "Colegio Efanor",
+      "tempo": "2:29.91",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Paulo Rodrigues, ALVES",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "2:29.96",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Afonso Ferreira, REIS",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "2:30.21",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Andre Magalhaes, MOURA",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "2:30.78",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Hugo Miguel, SANTOS",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "2:32.47",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Tiago Daniel, GONCALVES",
+      "clube": "Aquatico Pacense",
+      "tempo": "2:33.02",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 24,
+      "nome": "Martim Oliveira, DIAS",
+      "clube": "Cnac",
+      "tempo": "2:33.08",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
    },
    "50m Mariposa": {
     "linhas": [
@@ -512,8 +2096,404 @@
       "estado": "OK"
      }
     ],
-    "fonte": "PDF · PointScore1.pdf (1.ª sessão)",
-    "em": "2026-11-28T11:49:00.000Z"
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "100m Mariposa": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Miguel Freitas, OVIEDO",
+      "clube": "Aac",
+      "tempo": "53.90",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Bernardo Magalhaes, MACHADO",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "54.23",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Artur Guterres, CARVALHO",
+      "clube": "Vilacondense",
+      "tempo": "55.82",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Tomas Pascoal, FERREIRA",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "56.39",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Joao Coelho, CASTRO",
+      "clube": "Sporting de Espinho",
+      "tempo": "56.76",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Ricardo Figueiredo, FERNANDES",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "56.82",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Ricardo Filipe, ROCHA",
+      "clube": "Aquatico Pacense",
+      "tempo": "56.88",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "David Alexandre, ANTUNES",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "57.02",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Dinis Miranda, DIOGO",
+      "clube": "Cnac",
+      "tempo": "57.53",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Joao Cruz, CASTRO",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "57.59",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Fernando Souza, SILVA",
+      "clube": "Nacional de Natação",
+      "tempo": "57.61",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Guilherme Costa, REBELO",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "57.97",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Matias Barros, REIS",
+      "clube": "Fluvial Portuense",
+      "tempo": "57.99",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Tomas Rocha, DORES",
+      "clube": "Colegio Efanor",
+      "tempo": "58.03",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Rafael Moreira, ASSUNCAO",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "58.06",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Jose Pedro, SAMPAIO",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "58.08",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Dario Rafael, OLIVEIRA",
+      "clube": "Portinado",
+      "tempo": "58.17",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Rodrigo Alexandre, TRAVASSOS",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "58.21",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Luis Filipe, CARVALHO",
+      "clube": "Clube Naval Povoense",
+      "tempo": "59.04",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Guilherme Meireles, MARRAZES",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "59.21",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Antonio Antunes, JORGE",
+      "clube": "Alcobaca",
+      "tempo": "1:00.50",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Tomas Martim, MORENO",
+      "clube": "União Piedense",
+      "tempo": "1:02.26",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Rodrigo Coutinho, MORAIS",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "1:14.69",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": null,
+      "nome": "Joao Tomas, NUNES",
+      "clube": "Cnol",
+      "tempo": null,
+      "pts": 0.0,
+      "estado": "DSQ"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "100m Livres": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Santiago Agostinho, PARREIRA",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "50.72",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Miguel Vicente, SILVA",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "51.32",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Filipe Silva, RIBEIRO",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "51.51",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Joao Nuno, GASPAR",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "52.04",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Erik Anthony, HOWLAND",
+      "clube": "Fluvial Portuense",
+      "tempo": "52.20",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Alexandre Ribeiro, MENDONCA",
+      "clube": "Portinado",
+      "tempo": "52.28",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Joao Cruz, CASTRO",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "52.34",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Eduardo Pires, SILVA",
+      "clube": "Vilacondense",
+      "tempo": "52.36",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Diogo Borges, PORTELA",
+      "clube": "Colegio Efanor",
+      "tempo": "52.46",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Vasco Pereira, BASTOS",
+      "clube": "Cnac",
+      "tempo": "52.66",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Hugo Miguel, VIEGAS",
+      "clube": "Cnol",
+      "tempo": "52.87",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Rodrigo Ribeiro, GOMES",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "52.87",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Ricardo Filipe, ROCHA",
+      "clube": "Aquatico Pacense",
+      "tempo": "52.92",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Guilherme Romeira, PINTO",
+      "clube": "Sporting de Espinho",
+      "tempo": "52.97",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Daniel, TSYKAL",
+      "clube": "Alcobaca",
+      "tempo": "53.08",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Vasco Alexandre, MARTINS",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "53.23",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Joao Ferreira, MARQUES",
+      "clube": "Aac",
+      "tempo": "53.29",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Salvador Agostinho, SANTOS",
+      "clube": "União Piedense",
+      "tempo": "53.63",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Eduardo Miguel, LIMA",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "53.66",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Fernando Souza, SILVA",
+      "clube": "Nacional de Natação",
+      "tempo": "53.77",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Porfirio Braga, NUNES",
+      "clube": "Clube Naval Povoense",
+      "tempo": "54.06",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Rodrigo Pinto, OLIVEIRA",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "55.02",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Joao Jesus, CRESPO",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "55.29",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 24,
+      "nome": "Joao Miguel, TEIXEIRA",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "56.41",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
    },
    "100m Costas": {
     "linhas": [
@@ -710,190 +2690,998 @@
       "estado": "OK"
      }
     ],
-    "fonte": "PDF · PointScore1.pdf (1.ª sessão)",
-    "em": "2026-11-28T11:49:00.000Z"
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
    },
-   "200m Estilos": {
+   "50m Costas": {
     "linhas": [
      {
       "lugar": 1,
-      "nome": "Leonardo Jose, CRUZ",
-      "clube": "Alcobaca",
-      "tempo": "2:03.46",
+      "nome": "Marin, CEPELEAGA",
+      "clube": "Portinado",
+      "tempo": "25.69",
       "pts": 25.0,
       "estado": "OK"
      },
      {
       "lugar": 2,
-      "nome": "Gil Afonso, RODRIGUES",
-      "clube": "Fluvial Portuense",
-      "tempo": "2:06.51",
+      "nome": "Bruno Rafael, MACHADO",
+      "clube": "Colegio Efanor",
+      "tempo": "26.24",
       "pts": 23.0,
       "estado": "OK"
      },
      {
       "lugar": 3,
-      "nome": "David Ferreira, RELVAS",
-      "clube": "Nautico Marinha Grande",
-      "tempo": "2:06.53",
+      "nome": "Gaspar Pinheiro, LIMA",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "26.43",
       "pts": 22.0,
       "estado": "OK"
      },
      {
       "lugar": 4,
-      "nome": "Guilherme Costa, SOARES",
-      "clube": "Vilacondense",
-      "tempo": "2:07.66",
+      "nome": "Rodrigo Vieira, RODRIGUES",
+      "clube": "Sporting de Espinho",
+      "tempo": "26.57",
       "pts": 21.0,
       "estado": "OK"
      },
      {
       "lugar": 5,
-      "nome": "Rui Silva, PEREIRA",
-      "clube": "ADRCCI Monte Maior",
-      "tempo": "2:08.70",
+      "nome": "Pedro Souza, SILVA",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "26.63",
       "pts": 20.0,
       "estado": "OK"
      },
      {
       "lugar": 6,
-      "nome": "Miguel Salomao, TRISTAO",
-      "clube": "Portinado",
-      "tempo": "2:09.46",
+      "nome": "David Dourado, GOMES",
+      "clube": "Clube Naval Povoense",
+      "tempo": "26.69",
       "pts": 19.0,
       "estado": "OK"
      },
      {
       "lugar": 7,
-      "nome": "Tomas Rocha, DORES",
-      "clube": "Colegio Efanor",
-      "tempo": "2:09.61",
+      "nome": "Manuel Alves, GONCALVES",
+      "clube": "Aquatico Pacense",
+      "tempo": "26.79",
       "pts": 18.0,
       "estado": "OK"
      },
      {
       "lugar": 8,
-      "nome": "David Xavier, ALMEIDA",
-      "clube": "Ba Leiria / Sk Coffee",
-      "tempo": "2:10.30",
+      "nome": "Pedro Afonso, PROTETI",
+      "clube": "Fluvial Portuense",
+      "tempo": "27.01",
       "pts": 17.0,
       "estado": "OK"
      },
      {
       "lugar": 9,
-      "nome": "Jose Pedro, SAMPAIO",
-      "clube": "FOCA Quinta Da Lixa - Cnf",
-      "tempo": "2:11.91",
+      "nome": "Rui Afonso, FERNANDES",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "27.17",
       "pts": 16.0,
       "estado": "OK"
      },
      {
       "lugar": 10,
-      "nome": "Guilherme Costa, REBELO",
-      "clube": "S.I.R. Os Pimpoes",
-      "tempo": "2:11.97",
+      "nome": "Dinis Lamas, SANTOS",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "27.23",
       "pts": 15.0,
       "estado": "OK"
      },
      {
       "lugar": 11,
-      "nome": "Joaquim Agra, MERUJE",
-      "clube": "Aac",
-      "tempo": "2:12.05",
+      "nome": "Joao Daniel, SANTOS",
+      "clube": "Alcobaca",
+      "tempo": "27.32",
       "pts": 14.0,
       "estado": "OK"
      },
      {
       "lugar": 12,
-      "nome": "Sergio Daniel, ARAUJO",
-      "clube": "Clube Naval Povoense",
-      "tempo": "2:12.33",
+      "nome": "Filipe Assuncao, TEIXEIRA",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "27.35",
       "pts": 13.0,
       "estado": "OK"
      },
      {
       "lugar": 13,
-      "nome": "Jose Miguel, MARQUES",
-      "clube": "Condeixa Aqua Clube",
-      "tempo": "2:12.46",
+      "nome": "Hugo Miguel, VIEGAS",
+      "clube": "Cnol",
+      "tempo": "27.73",
       "pts": 12.0,
       "estado": "OK"
      },
      {
       "lugar": 14,
-      "nome": "Miguel Tomas, GOMES",
-      "clube": "Cnac",
-      "tempo": "2:14.52",
+      "nome": "Guilherme Ferreira, ALMEIDA",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "27.91",
       "pts": 11.0,
       "estado": "OK"
      },
      {
       "lugar": 15,
-      "nome": "Paulo Rodrigues, ALVES",
-      "clube": "Clube Desportivo Sao Roque",
-      "tempo": "2:14.63",
+      "nome": "Francisco Fernandes, PEREIRA",
+      "clube": "Aac",
+      "tempo": "27.92",
       "pts": 10.0,
       "estado": "OK"
      },
      {
       "lugar": 16,
-      "nome": "Matias Matos, DUARTE",
-      "clube": "Leixoes Sport Clube",
-      "tempo": "2:14.98",
+      "nome": "Martim Chambel, PINTO",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "28.01",
       "pts": 9.0,
       "estado": "OK"
      },
      {
       "lugar": 17,
-      "nome": "Jose Pedro, SALVADINHO",
-      "clube": "Nacional de Natação",
-      "tempo": "2:15.22",
+      "nome": "Francisco Martins, SIMOES",
+      "clube": "Cnac",
+      "tempo": "28.29",
       "pts": 8.0,
       "estado": "OK"
      },
      {
       "lugar": 18,
-      "nome": "Tiago Daniel, GONCALVES",
-      "clube": "Aquatico Pacense",
-      "tempo": "2:18.10",
+      "nome": "Bernardo Miguel, OLIVEIRA",
+      "clube": "Nacional de Natação",
+      "tempo": "28.30",
       "pts": 7.0,
       "estado": "OK"
      },
      {
       "lugar": 19,
-      "nome": "Ivan Vazquez, MACIAS",
-      "clube": "Cnol",
-      "tempo": "2:18.28",
+      "nome": "Pedro Pereira, OLIVEIRA",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "28.62",
       "pts": 6.0,
       "estado": "OK"
      },
      {
       "lugar": 20,
-      "nome": "Tomes Pargana, MENDES",
-      "clube": "União Piedense",
-      "tempo": "2:23.39",
+      "nome": "Pedro Correia, PESTANA",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "28.74",
       "pts": 5.0,
       "estado": "OK"
      },
      {
       "lugar": 21,
-      "nome": "Ricardo Lourenco, FERREIRA",
-      "clube": "Sporting de Espinho",
-      "tempo": "2:23.67",
+      "nome": "Francisco Vilar, BRITO",
+      "clube": "Vilacondense",
+      "tempo": "29.26",
       "pts": 4.0,
       "estado": "OK"
      },
      {
       "lugar": 22,
-      "nome": "Tiago Filipe, SAPATA",
-      "clube": "Academico Viseu Futebol Clube",
-      "tempo": "2:30.09",
+      "nome": "Tomes Pargana, MENDES",
+      "clube": "União Piedense",
+      "tempo": "29.33",
       "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Joao Miguel, TEIXEIRA",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "29.37",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 24,
+      "nome": "Joao Ventura, PAIS",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "30.01",
+      "pts": 1.0,
       "estado": "OK"
      }
     ],
-    "fonte": "PDF · PointScore1.pdf (1.ª sessão)",
-    "em": "2026-11-28T11:49:00.000Z"
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "200m Costas": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Ricardo Figueiredo, FERNANDES",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "2:00.17",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Rodrigo Vieira, RODRIGUES",
+      "clube": "Sporting de Espinho",
+      "tempo": "2:02.14",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Filipe Assuncao, TEIXEIRA",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "2:04.21",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Marin, CEPELEAGA",
+      "clube": "Portinado",
+      "tempo": "2:04.45",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Jose Moutinho, VALENTE",
+      "clube": "Fluvial Portuense",
+      "tempo": "2:05.38",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Joao Baixinho, ROXO",
+      "clube": "União Piedense",
+      "tempo": "2:05.52",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Francisco Fernandes, PEREIRA",
+      "clube": "Aac",
+      "tempo": "2:06.04",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Pedro Santos, PEREIRA",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "2:07.21",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Joao Daniel, SANTOS",
+      "clube": "Alcobaca",
+      "tempo": "2:09.31",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "David Dourado, GOMES",
+      "clube": "Clube Naval Povoense",
+      "tempo": "2:10.14",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Francisco Martins, SIMOES",
+      "clube": "Cnac",
+      "tempo": "2:10.49",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Dinis Lamas, SANTOS",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "2:11.22",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Gil Santos, LEMOS",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "2:11.30",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Bernardo Miguel, OLIVEIRA",
+      "clube": "Nacional de Natação",
+      "tempo": "2:11.31",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Ivan Vazquez, MACIAS",
+      "clube": "Cnol",
+      "tempo": "2:11.93",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Rodrigo Cerquido, PEREIRA",
+      "clube": "Colegio Efanor",
+      "tempo": "2:12.00",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Pedro Pereira, OLIVEIRA",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "2:12.40",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Rafael Pires, PARENTE",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "2:14.02",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Rodrigo Manuel, COELHO",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "2:17.98",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Pedro Correia, PESTANA",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "2:18.50",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Bruno Shinji, KOBAYASHI",
+      "clube": "Vilacondense",
+      "tempo": "2:20.39",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Tiago Daniel, GONCALVES",
+      "clube": "Aquatico Pacense",
+      "tempo": "2:22.83",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Bernardo Bento, DINIS",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "2:25.59",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 24,
+      "nome": "Rui Afonso, FERNANDES",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "2:30.11",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "50m Livres": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Bernardo Magalhaes, MACHADO",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "22.89",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Miguel Vicente, SILVA",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "23.03",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Joao Duarte, SANTOS",
+      "clube": "Cnol",
+      "tempo": "23.15",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Gaspar Pinheiro, LIMA",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "23.42",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Manuel Alves, GONCALVES",
+      "clube": "Aquatico Pacense",
+      "tempo": "23.54",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Erik Anthony, HOWLAND",
+      "clube": "Fluvial Portuense",
+      "tempo": "23.64",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Pedro Roque, IGREJA",
+      "clube": "Vilacondense",
+      "tempo": "23.70",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Miguel Freitas, MARQUES",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "23.75",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Alexandre Ribeiro, MENDONCA",
+      "clube": "Portinado",
+      "tempo": "23.78",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Vasco Pereira, BASTOS",
+      "clube": "Cnac",
+      "tempo": "23.85",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Rodrigo Alexandre, TRAVASSOS",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "23.86",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Rafael Moreira, ASSUNCAO",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "24.02",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Salvador Agostinho, SANTOS",
+      "clube": "União Piedense",
+      "tempo": "24.06",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Diogo Borges, PORTELA",
+      "clube": "Colegio Efanor",
+      "tempo": "24.07",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Daniel, TSYKAL",
+      "clube": "Alcobaca",
+      "tempo": "24.09",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Tiago Pinheiro, CARRANCA",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "24.39",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Afonso Martim, GOUVEIA",
+      "clube": "Aac",
+      "tempo": "24.51",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Rodrigo Santos, COUTINHO",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "24.55",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Rodrigo Ribeiro, GOMES",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "24.59",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Sergio Daniel, ARAUJO",
+      "clube": "Clube Naval Povoense",
+      "tempo": "24.71",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Francisco Pereira, SANTOS",
+      "clube": "Sporting de Espinho",
+      "tempo": "25.16",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Joao Miguel, TEIXEIRA",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "25.27",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Clemente Fernandez, MENDE",
+      "clube": "Nacional de Natação",
+      "tempo": "25.44",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": null,
+      "nome": "Leonardo Cunha, MOURA",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": null,
+      "pts": 0.0,
+      "estado": "DSQ"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "4x200m Livres": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "S.I.R. Os Pimpoes 1",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "7:40.91",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Nautico Marinha Grande 1",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "7:43.53",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "ADRCCI Monte Maior 1",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "7:43.57",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Fluvial Portuense 1",
+      "clube": "Fluvial Portuense",
+      "tempo": "7:44.54",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Aac 3",
+      "clube": "Aac",
+      "tempo": "7:47.05",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "FOCA Quinta Da Lixa - Cnf 1",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "7:47.81",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Vilacondense 1",
+      "clube": "Vilacondense",
+      "tempo": "7:48.36",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Cnac 2",
+      "clube": "Cnac",
+      "tempo": "7:52.11",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Portinado 1",
+      "clube": "Portinado",
+      "tempo": "7:52.75",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Leixoes Sport Clube 1",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "7:53.52",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Colegio Efanor 1",
+      "clube": "Colegio Efanor",
+      "tempo": "7:53.71",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Ba Leiria / Sk Coffee 1",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "7:53.92",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Condeixa Aqua Clube 1",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "7:54.89",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Clube Naval Povoense 1",
+      "clube": "Clube Naval Povoense",
+      "tempo": "7:58.31",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Sporting de Espinho 1",
+      "clube": "Sporting de Espinho",
+      "tempo": "7:58.40",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Alcobaca 1",
+      "clube": "Alcobaca",
+      "tempo": "8:01.31",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Cnol 1",
+      "clube": "Cnol",
+      "tempo": "8:02.07",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Clube Desportivo Nacional 1",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "8:03.18",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "Clube Desportivo Sao Roque 1",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "8:04.55",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Nacional de Natação 1",
+      "clube": "Nacional de Natação",
+      "tempo": "8:04.63",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "União Piedense 1",
+      "clube": "União Piedense",
+      "tempo": "8:06.37",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Clube Desportivo Feirense 1",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "8:11.17",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Aquatico Pacense 1",
+      "clube": "Aquatico Pacense",
+      "tempo": "8:18.85",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 24,
+      "nome": "Academico Viseu Futebol Clube 1",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "9:03.34",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
+   },
+   "4x100m Estilos": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Sporting de Espinho 1",
+      "clube": "Sporting de Espinho",
+      "tempo": "3:47.92",
+      "pts": 25.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Portinado 1",
+      "clube": "Portinado",
+      "tempo": "3:48.15",
+      "pts": 23.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Leixoes Sport Clube 1",
+      "clube": "Leixoes Sport Clube",
+      "tempo": "3:50.02",
+      "pts": 22.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Aac 2",
+      "clube": "Aac",
+      "tempo": "3:50.43",
+      "pts": 21.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Vilacondense 1",
+      "clube": "Vilacondense",
+      "tempo": "3:53.29",
+      "pts": 20.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Cnac 2",
+      "clube": "Cnac",
+      "tempo": "3:53.47",
+      "pts": 19.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Ba Leiria / Sk Coffee 1",
+      "clube": "Ba Leiria / Sk Coffee",
+      "tempo": "3:53.57",
+      "pts": 18.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Fluvial Portuense 1",
+      "clube": "Fluvial Portuense",
+      "tempo": "3:53.72",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Clube Naval Povoense 1",
+      "clube": "Clube Naval Povoense",
+      "tempo": "3:54.66",
+      "pts": 16.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Clube Desportivo Sao Roque 1",
+      "clube": "Clube Desportivo Sao Roque",
+      "tempo": "3:54.92",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Colegio Efanor 1",
+      "clube": "Colegio Efanor",
+      "tempo": "3:54.99",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Alcobaca 1",
+      "clube": "Alcobaca",
+      "tempo": "3:55.25",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Clube Desportivo Nacional 1",
+      "clube": "Clube Desportivo Nacional",
+      "tempo": "3:55.44",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "FOCA Quinta Da Lixa - Cnf 1",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "3:55.66",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "ADRCCI Monte Maior 1",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "3:55.91",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "S.I.R. Os Pimpoes 1",
+      "clube": "S.I.R. Os Pimpoes",
+      "tempo": "3:56.02",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 17,
+      "nome": "Nautico Marinha Grande 1",
+      "clube": "Nautico Marinha Grande",
+      "tempo": "3:56.39",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 18,
+      "nome": "Cnol 1",
+      "clube": "Cnol",
+      "tempo": "3:56.67",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 19,
+      "nome": "União Piedense 1",
+      "clube": "União Piedense",
+      "tempo": "3:57.37",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 20,
+      "nome": "Aquatico Pacense 1",
+      "clube": "Aquatico Pacense",
+      "tempo": "3:58.10",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 21,
+      "nome": "Condeixa Aqua Clube 1",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "3:59.96",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 22,
+      "nome": "Clube Desportivo Feirense 1",
+      "clube": "Clube Desportivo Feirense",
+      "tempo": "4:02.26",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 23,
+      "nome": "Academico Viseu Futebol Clube 1",
+      "clube": "Academico Viseu Futebol Clube",
+      "tempo": "4:10.32",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": null,
+      "nome": "Nacional de Natação 1",
+      "clube": "Nacional de Natação",
+      "tempo": null,
+      "pts": 0.0,
+      "estado": "DSQ"
+     }
+    ],
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
    },
    "4x100m Livres": {
     "linhas": [
@@ -923,7 +3711,7 @@
      },
      {
       "lugar": 4,
-      "nome": "Clube Desportivo Sao Roque",
+      "nome": "Clube Desportivo Sao Roque 1",
       "clube": "Clube Desportivo Sao Roque",
       "tempo": "3:31.17",
       "pts": 21.0,
@@ -1083,15 +3871,15 @@
      },
      {
       "lugar": 24,
-      "nome": "Academico Viseu Futebol Clube",
+      "nome": "Academico Viseu Futebol Clube 1",
       "clube": "Academico Viseu Futebol Clube",
       "tempo": "3:45.21",
       "pts": 1.0,
       "estado": "OK"
      }
     ],
-    "fonte": "PDF · PointScore1.pdf (1.ª sessão)",
-    "em": "2026-11-28T11:49:00.000Z"
+    "fonte": "LXF · resultados oficiais",
+    "em": "2026-11-29T19:13:00.000Z"
    }
   }
  }

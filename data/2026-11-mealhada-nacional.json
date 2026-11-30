@@ -1,0 +1,496 @@
+{
+ "id": "2026-11-mealhada-nacional",
+ "nome": "Campeonato Nacional de Clubes · 2.ª Divisão Masculinos",
+ "local": "Mealhada",
+ "inicio": "2026-11-28",
+ "fim": "2026-11-29",
+ "piscina": 25,
+ "organizador": "FPN",
+ "tipo": "nacional",
+ "url": "https://live.swimrankings.net/11002/",
+ "fonte": "Resultados LXF (Splash Meet Manager, FPN, 29/11/2026)",
+ "estrutura": [
+  {
+   "grupo": "Absolutos",
+   "categorias": [
+    "Absolutos"
+   ]
+  }
+ ],
+ "equipa": {
+  "classificacao": 15,
+  "clubes": 24,
+  "pontos": 227.0,
+  "porSessao": {
+   "1": 70.0,
+   "2": 51.0,
+   "3": 37.0,
+   "4": 69.0
+  },
+  "tabela": [
+   {
+    "lugar": 1,
+    "clube": "Associacao Academica de Coimbra",
+    "pontos": 357.0
+   },
+   {
+    "lugar": 2,
+    "clube": "Clube Fluvial Vilacondense",
+    "pontos": 340.0
+   },
+   {
+    "lugar": 3,
+    "clube": "Clube Fluvial Portuense",
+    "pontos": 323.0
+   },
+   {
+    "lugar": 4,
+    "clube": "Leixoes Sport Clube",
+    "pontos": 321.0
+   },
+   {
+    "lugar": 5,
+    "clube": "Portinado-Assoc Natacao de Portimao",
+    "pontos": 289.0
+   },
+   {
+    "lugar": 6,
+    "clube": "Desportivo Nautico da Marinha Grande",
+    "pontos": 279.0
+   },
+   {
+    "lugar": 7,
+    "clube": "Soc Instrucao e Recreio Os Pimpoes",
+    "pontos": 269.0
+   },
+   {
+    "lugar": 8,
+    "clube": "Clube Náutico Académico de Coimbra",
+    "pontos": 266.0
+   },
+   {
+    "lugar": 9,
+    "clube": "Ba Leiria / Sk Coffee",
+    "pontos": 258.0
+   },
+   {
+    "lugar": 10,
+    "clube": "Associação Desportiva Recreativa Cultural Colegio Integrado Monte Maior",
+    "pontos": 258.0
+   },
+   {
+    "lugar": 11,
+    "clube": "Sporting Clube de Espinho",
+    "pontos": 257.0
+   },
+   {
+    "lugar": 12,
+    "clube": "Clube Naval Povoense",
+    "pontos": 246.0
+   },
+   {
+    "lugar": 13,
+    "clube": "Clube de Natacao de Alcobaca",
+    "pontos": 229.0
+   },
+   {
+    "lugar": 14,
+    "clube": "Clube Desportivo Sao Roque",
+    "pontos": 229.0
+   },
+   {
+    "lugar": 15,
+    "clube": "FOCA - Clube de Natacao de Felgueiras",
+    "pontos": 227.0
+   },
+   {
+    "lugar": 16,
+    "clube": "Colegio Efanor",
+    "pontos": 222.0
+   },
+   {
+    "lugar": 17,
+    "clube": "Clube Natacao Olhao",
+    "pontos": 217.0
+   },
+   {
+    "lugar": 18,
+    "clube": "Condeixa Aqua Clube",
+    "pontos": 199.0
+   },
+   {
+    "lugar": 19,
+    "clube": "União Piedense",
+    "pontos": 195.0
+   },
+   {
+    "lugar": 20,
+    "clube": "Clube Aquatico Pacense",
+    "pontos": 180.0
+   },
+   {
+    "lugar": 21,
+    "clube": "Clube Nacional de Natação",
+    "pontos": 167.0
+   },
+   {
+    "lugar": 22,
+    "clube": "Clube Desportivo Nacional",
+    "pontos": 164.0
+   },
+   {
+    "lugar": 23,
+    "clube": "Clube Desportivo Feirense",
+    "pontos": 141.0
+   },
+   {
+    "lugar": 24,
+    "clube": "Academico Viseu Futebol Clube",
+    "pontos": 83.0
+   }
+  ]
+ },
+ "resultados": [
+  {
+   "nprova": 2,
+   "prova": "400m Livres",
+   "genero": "M",
+   "nadador": "Eduardo Miguel Lima",
+   "ano": 2008,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "4:11.19",
+   "inscPiscina": 50,
+   "ref": null,
+   "resultado": "4:04.10",
+   "estado": "OK",
+   "lugar": 3,
+   "sessao": 1,
+   "pontos": 657,
+   "ptsClube": 22
+  },
+  {
+   "nprova": 4,
+   "prova": "50m Mariposa",
+   "genero": "M",
+   "nadador": "Leonardo Cunha Moura",
+   "ano": 2007,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "26.08",
+   "inscPiscina": 25,
+   "ref": "26.08",
+   "resultado": "26.23",
+   "estado": "OK",
+   "lugar": 16,
+   "sessao": 1,
+   "pontos": 536,
+   "ptsClube": 9
+  },
+  {
+   "nprova": 6,
+   "prova": "100m Costas",
+   "genero": "M",
+   "nadador": "Filipe Assunção Teixeira",
+   "ano": 2009,
+   "escalao": "Juniores",
+   "categoria": "Absolutos",
+   "insc": "1:00.92",
+   "inscPiscina": 50,
+   "ref": null,
+   "resultado": "58.48",
+   "estado": "OK",
+   "lugar": 8,
+   "sessao": 1,
+   "pontos": 558,
+   "ptsClube": 17
+  },
+  {
+   "nprova": 8,
+   "prova": "200m Estilos",
+   "genero": "M",
+   "nadador": "José Pedro Sampaio",
+   "ano": 1998,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "2:11.29",
+   "inscPiscina": 25,
+   "ref": "2:11.29",
+   "resultado": "2:11.91",
+   "estado": "OK",
+   "lugar": 9,
+   "sessao": 1,
+   "pontos": 562,
+   "ptsClube": 16
+  },
+  {
+   "nprova": 12,
+   "prova": "200m Mariposa",
+   "genero": "M",
+   "nadador": "Guilherme Pereira Novais",
+   "ano": 2009,
+   "escalao": "Juniores",
+   "categoria": "Absolutos",
+   "insc": "2:11.17",
+   "inscPiscina": 50,
+   "ref": null,
+   "resultado": "2:07.61",
+   "estado": "OK",
+   "lugar": 6,
+   "sessao": 2,
+   "pontos": 587,
+   "ptsClube": 19
+  },
+  {
+   "nprova": 14,
+   "prova": "100m Bruços",
+   "genero": "M",
+   "nadador": "Rúben Gonçalo Alonso",
+   "ano": 2010,
+   "escalao": "Juniores",
+   "categoria": "Absolutos",
+   "insc": "1:07.71",
+   "inscPiscina": 25,
+   "ref": "1:07.71",
+   "resultado": "1:08.15",
+   "estado": "OK",
+   "lugar": 17,
+   "sessao": 2,
+   "pontos": 533,
+   "ptsClube": 8
+  },
+  {
+   "nprova": 16,
+   "prova": "200m Livres",
+   "genero": "M",
+   "nadador": "Eduardo Miguel Lima",
+   "ano": 2008,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "1:57.17",
+   "inscPiscina": 50,
+   "ref": null,
+   "resultado": "1:55.80",
+   "estado": "OK",
+   "lugar": 12,
+   "sessao": 2,
+   "pontos": 617,
+   "ptsClube": 13
+  },
+  {
+   "nprova": 20,
+   "prova": "1500m Livres",
+   "genero": "M",
+   "nadador": "Rodrigo Teixeira Pinto",
+   "ano": 2009,
+   "escalao": "Juniores",
+   "categoria": "Absolutos",
+   "insc": "17:48.95",
+   "inscPiscina": 50,
+   "ref": null,
+   "resultado": "17:37.82",
+   "estado": "OK",
+   "lugar": 21,
+   "sessao": 3,
+   "pontos": 513,
+   "ptsClube": 4
+  },
+  {
+   "nprova": 22,
+   "prova": "50m Livres",
+   "genero": "M",
+   "nadador": "Leonardo Cunha Moura",
+   "ano": 2007,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "25.33",
+   "inscPiscina": 25,
+   "ref": "25.33",
+   "resultado": null,
+   "estado": "DSQ",
+   "lugar": null,
+   "sessao": 3,
+   "ptsClube": 0,
+   "motivo": "14.1 - O(a) atleta usou mais do que um fato de banho, relógio"
+  },
+  {
+   "nprova": 24,
+   "prova": "200m Bruços",
+   "genero": "M",
+   "nadador": "Rúben Gonçalo Alonso",
+   "ano": 2010,
+   "escalao": "Juniores",
+   "categoria": "Absolutos",
+   "insc": "2:28.96",
+   "inscPiscina": 25,
+   "ref": "2:28.96",
+   "resultado": "2:28.71",
+   "estado": "OK",
+   "lugar": 14,
+   "sessao": 3,
+   "pontos": 519,
+   "ptsClube": 11
+  },
+  {
+   "nprova": 26,
+   "prova": "50m Costas",
+   "genero": "M",
+   "nadador": "Filipe Assunção Teixeira",
+   "ano": 2009,
+   "escalao": "Juniores",
+   "categoria": "Absolutos",
+   "insc": "27.78",
+   "inscPiscina": 25,
+   "ref": "27.78",
+   "resultado": "27.35",
+   "estado": "OK",
+   "lugar": 12,
+   "sessao": 3,
+   "pontos": 528,
+   "ptsClube": 13
+  },
+  {
+   "nprova": 28,
+   "prova": "100m Mariposa",
+   "genero": "M",
+   "nadador": "José Pedro Sampaio",
+   "ano": 1998,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "58.44",
+   "inscPiscina": 25,
+   "ref": "58.44",
+   "resultado": "58.08",
+   "estado": "OK",
+   "lugar": 16,
+   "sessao": 3,
+   "pontos": 553,
+   "ptsClube": 9
+  },
+  {
+   "nprova": 30,
+   "prova": "400m Estilos",
+   "genero": "M",
+   "nadador": "Guilherme Pereira Novais",
+   "ano": 2009,
+   "escalao": "Juniores",
+   "categoria": "Absolutos",
+   "insc": "4:37.36",
+   "inscPiscina": 25,
+   "ref": "4:37.36",
+   "resultado": "4:36.12",
+   "estado": "OK",
+   "lugar": 7,
+   "sessao": 4,
+   "pontos": 614,
+   "ptsClube": 18
+  },
+  {
+   "nprova": 32,
+   "prova": "100m Livres",
+   "genero": "M",
+   "nadador": "Eduardo Miguel Lima",
+   "ano": 2008,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "55.29",
+   "inscPiscina": 50,
+   "ref": null,
+   "resultado": "53.66",
+   "estado": "OK",
+   "lugar": 19,
+   "sessao": 4,
+   "pontos": 583,
+   "ptsClube": 6
+  },
+  {
+   "nprova": 34,
+   "prova": "200m Costas",
+   "genero": "M",
+   "nadador": "Filipe Assunção Teixeira",
+   "ano": 2009,
+   "escalao": "Juniores",
+   "categoria": "Absolutos",
+   "insc": "2:11.26",
+   "inscPiscina": 50,
+   "ref": null,
+   "resultado": "2:04.21",
+   "estado": "OK",
+   "lugar": 3,
+   "sessao": 4,
+   "pontos": 606,
+   "ptsClube": 22
+  },
+  {
+   "nprova": 36,
+   "prova": "50m Bruços",
+   "genero": "M",
+   "nadador": "Rúben Gonçalo Alonso",
+   "ano": 2010,
+   "escalao": "Juniores",
+   "categoria": "Absolutos",
+   "insc": "32.46",
+   "inscPiscina": 50,
+   "ref": null,
+   "resultado": "31.50",
+   "estado": "OK",
+   "lugar": 21,
+   "sessao": 4,
+   "pontos": 496,
+   "ptsClube": 4
+  }
+ ],
+ "estafetas": [
+  {
+   "nprova": 10,
+   "prova": "4x100m Livres",
+   "genero": "M",
+   "categoria": "Absolutos",
+   "equipa": "FOCA 1",
+   "lugar": 19,
+   "tempo": "3:35.57",
+   "estado": "OK",
+   "nadadores": [
+    "Eduardo Miguel Lima",
+    "José Pedro Sampaio",
+    "José Pedro Almeida",
+    "Afonso Martim Leite"
+   ],
+   "ptsClube": 6
+  },
+  {
+   "nprova": 18,
+   "prova": "4x100m Estilos",
+   "genero": "M",
+   "categoria": "Absolutos",
+   "equipa": "FOCA 1",
+   "lugar": 14,
+   "tempo": "3:55.66",
+   "estado": "OK",
+   "nadadores": [
+    "Filipe Assunção Teixeira",
+    "Rúben Gonçalo Alonso",
+    "José Pedro Sampaio",
+    "Afonso Martim Leite"
+   ],
+   "ptsClube": 11
+  },
+  {
+   "nprova": 38,
+   "prova": "4x200m Livres",
+   "genero": "M",
+   "categoria": "Absolutos",
+   "equipa": "FOCA 1",
+   "lugar": 6,
+   "tempo": "7:47.81",
+   "estado": "OK",
+   "nadadores": [
+    "Eduardo Miguel Lima",
+    "José Pedro Sampaio",
+    "Guilherme Pereira Novais",
+    "Afonso Martim Leite"
+   ],
+   "ptsClube": 19
+  }
+ ]
+}
