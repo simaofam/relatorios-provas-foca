@@ -104,6 +104,17 @@
    "rp": []
   },
   {
+   "nadador": "Beatriz Ribeiro Cunha",
+   "nascimento": null,
+   "ano": 2001,
+   "genero": "F",
+   "obs": "Acrescentada a 04/12/2026 (RP indicados pelo Simão; piscina assumida 25m)",
+   "rp": [
+    {"prova": "50m Bruços", "pisc": 25, "tempo": "36.71"},
+    {"prova": "100m Bruços", "pisc": 25, "tempo": "1:20.34"}
+   ]
+  },
+  {
    "nadador": "Bernardo Pereira Pacheco",
    "nascimento": "2012-03-27",
    "ano": 2012,
