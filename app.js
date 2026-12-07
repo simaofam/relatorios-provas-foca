@@ -441,7 +441,7 @@ function vistaListaComps() {
 const eur = v => v.toLocaleString('pt-PT') + ' €';
 function premiosComp(c, ls, es) {
   const P = ESTADO.premios; if (!P) return null;
-  const nivel = (P.tipos || {})[c.tipo] || null, tab = nivel ? P[nivel] : null;
+  const nivel = c.premiosComo || (P.tipos || {})[c.tipo] || null, tab = nivel ? P[nivel] : null;
   const itens = [], avisos = [];
   const rnLista = x => Array.isArray(x.rn) ? x.rn : x.rn ? [x.rn] : [];
   for (const l of ls) {
@@ -462,7 +462,7 @@ function secPremios(c, ls, es) {
   const R = premiosComp(c, ls, es);
   if (!R) return '<p class="aviso">Tabela de prémios (data/premios.json) não carregada.</p>';
   const P = ESTADO.premios, nomeN = { territorial: 'Territorial', nacional: 'Nacional', internacional: 'Internacional' }[R.nivel];
-  const cab = `<p class="ref-lbl" style="margin-bottom:8px">Coluna aplicada: <strong>${nomeN || 'nenhuma'}</strong>${nomeN ? '' : ` (${esc(nomeTipo(c.tipo))} não dá prémio por classificação)`} · RN: ${eur(P.rn)} por recorde (absoluto conta como absoluto + categoria) · ${esc(P.fonte || '')}</p>`;
+  const cab = `<p class="ref-lbl" style="margin-bottom:8px">Coluna aplicada: <strong>${nomeN || 'nenhuma'}</strong>${nomeN ? (c.premiosComo ? ` (${esc(nomeTipo(c.tipo))} enquadrado como ${nomeN}, por decisão do clube)` : '') : ` (${esc(nomeTipo(c.tipo))} não dá prémio por classificação)`} · RN: ${eur(P.rn)} por recorde (absoluto conta como absoluto + categoria) · ${esc(P.fonte || '')}</p>`;
   if (!R.itens.length) return cab + `<p class="vazio">Sem prémios nesta competição.</p>${R.avisos.map(a => `<p class="aviso">${esc(a)}</p>`).join('')}`;
   const cats = [...new Set(R.itens.map(x => x.cat))].sort(porEscalao);
   const soma = f => R.itens.filter(f).reduce((a, x) => a + x.valor, 0), conta = f => R.itens.filter(f).length;
