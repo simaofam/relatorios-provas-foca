@@ -1809,7 +1809,7 @@
     }
    },
    "entry": {
-    "fonte": "Entry List CNC 1.ª Divisão (Splash, 09/12/2026) · inscrições de 50m convertidas para 25m (pontos World Aquatics, aprox.) · Algés sem tempo = 5.º lugar · Beatriz Ribeiro Cunha com o RP do site",
+    "fonte": "Entry List CNC 1.ª Divisão (Splash, 09/12/2026) · inscrições de 50m convertidas para 25m (pontos World Aquatics, aprox.) · Algés sem tempo = 5.º lugar · Beatriz Ribeiro Cunha com o RP do site · outros clubes sem tempo = 5 pontos por prova",
     "adversarios": {
      "400m Livres": [
       {
@@ -3746,7 +3746,8 @@
        "insc": "NT"
       }
      ]
-    }
+    },
+    "ptsSemTempo": 5
    }
   },
   {

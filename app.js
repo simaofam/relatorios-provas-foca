@@ -1349,6 +1349,8 @@ function classificacaoPrevista(d, sol, fator) {
     ops.sort((a, b) => a.t - b.t);
     ops.forEach((o, i) => { const lugar = ops.findIndex(x => Math.abs(x.t - o.t) < 1e-6) + 1; tot[o.clube] = (tot[o.clube] || 0) + ptsLugar(lugar, d.clubes); addS(o.clube, l.sessao, ptsLugar(lugar, d.clubes)); });
     if (nosso == null && !l.estafeta && l.n) { tot[NOME_FOCA] += 1; addS(NOME_FOCA, l.sessao, 1); }
+    const pNT = usaEntry(d) ? d.entry?.ptsSemTempo : null;   // clubes inscritos sem tempo (NT): pontos fixos, sem ocupar lugar
+    if (pNT) for (const o of d.entry.semTempo?.[l.prova] || []) { tot[o.clube] = (tot[o.clube] || 0) + pNT; addS(o.clube, l.sessao, pNT); }
   }
   return Object.entries(tot).map(([clube, pts]) => ({ clube, pts, ses: ses[clube] || {} })).sort((a, b) => b.pts - a.pts);
 }
