@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T09:08:33.815Z",
+ "atualizado": "2026-12-11T11:00:00.000Z",
  "indisponiveis": {
   "1div": [
    "Alice Miranda Cunha",
@@ -21,26 +21,40 @@
   "1div": {
    "base": "A",
    "fixos": {
+    "400m Livres": "Francisca Soares Martins",
+    "50m Mariposa": "Isilda Raquel Gomes",
+    "100m Costas": "Maria João Ferreira",
+    "200m Estilos": "Ana Beatriz Vieira",
     "200m Mariposa": "Francisca Soares Martins",
     "100m Bruços": "Laura Daniela Gomes",
     "200m Livres": "Ana Beatriz Vieira",
+    "800m Livres": "Mariana Fernandes Cunha",
     "50m Livres": "Ana Beatriz Vieira",
     "200m Bruços": "Laura Daniela Gomes",
+    "50m Costas": "Maria João Ferreira",
     "100m Mariposa": "Isilda Raquel Gomes",
-    "50m Bruços": "Beatriz Ribeiro Cunha",
-    "800m Livres": "Mariana Fernandes Cunha"
+    "400m Estilos": "Mariana Fernandes Cunha",
+    "100m Livres": "Francisca Soares Martins",
+    "200m Costas": "Maria João Ferreira",
+    "50m Bruços": "Beatriz Ribeiro Cunha"
    },
    "tempos": {
-    "Isilda Raquel Gomes|50m Mariposa": "29.45",
-    "Teresa Isabel Rodrigues|100m Bruços": "1:19.30",
-    "Ana Beatriz Vieira|200m Livres": "2:05.50",
-    "Ana Beatriz Vieira|50m Livres": "27.21",
-    "Teresa Isabel Rodrigues|200m Bruços": "2:55.65",
+    "Francisca Soares Martins|400m Livres": "4:04.91",
+    "Isilda Raquel Gomes|50m Mariposa": "29.65",
+    "Maria João Ferreira|100m Costas": "1:06.33",
+    "Ana Beatriz Vieira|200m Estilos": "2:24.69",
+    "Francisca Soares Martins|200m Mariposa": "2:16.00",
+    "Laura Daniela Gomes|100m Bruços": "1:19.34",
+    "Ana Beatriz Vieira|200m Livres": "2:04.42",
+    "Mariana Fernandes Cunha|800m Livres": "9:20.00",
+    "Ana Beatriz Vieira|50m Livres": "26.91",
+    "Laura Daniela Gomes|200m Bruços": "2:51.84",
+    "Maria João Ferreira|50m Costas": "31.35",
     "Isilda Raquel Gomes|100m Mariposa": "1:06.54",
-    "Isilda Raquel Gomes|50m Bruços": "36.95",
-    "Francisca Soares Martins|200m Mariposa": "2:14.00",
-    "Beatriz Ribeiro Cunha|100m Bruços": "1:19.30",
-    "Beatriz Ribeiro Cunha|50m Bruços": "36.55"
+    "Mariana Fernandes Cunha|400m Estilos": "5:13.64",
+    "Francisca Soares Martins|100m Livres": "54.83",
+    "Maria João Ferreira|200m Costas": "2:20.93",
+    "Beatriz Ribeiro Cunha|50m Bruços": "36.71"
    },
    "estafetas": {
     "4x100m Livres": {
@@ -50,7 +64,7 @@
       "Mariana Fernandes Cunha",
       ""
      ],
-     "t": "3:53.56"
+     "t": "3:55.02"
     },
     "4x100m Estilos": {
      "m": [
@@ -59,7 +73,7 @@
       "",
       ""
      ],
-     "t": "4:22.76"
+     "t": "4:25.60"
     },
     "4x200m Livres": {
      "m": [
@@ -68,10 +82,11 @@
       "",
       ""
      ],
-     "t": "8:19.15"
+     "t": "8:22.13"
     }
    },
-   "lap": 0.4
+   "lap": 0.4,
+   "nota": "Escalação da Entry List (09/12/2026), tempos de inscrição"
   },
   "2div": {
    "base": "A",

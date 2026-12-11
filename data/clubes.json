@@ -1808,7 +1808,1946 @@
      ]
     }
    },
-   "entry": null
+   "entry": {
+    "fonte": "Entry List CNC 1.ª Divisão (Splash, 09/12/2026) · inscrições de 50m convertidas para 25m (pontos World Aquatics, aprox.) · Algés sem tempo = 5.º lugar · Beatriz Ribeiro Cunha com o RP do site",
+    "adversarios": {
+     "400m Livres": [
+      {
+       "clube": "Porto",
+       "tempo": "4:07.03",
+       "nome": "Angela Guillen, MARTINEZ",
+       "insc": "4:07.03 25m"
+      },
+      {
+       "clube": "Benfica",
+       "tempo": "4:07.90",
+       "nome": "Rebecca, RIMOLDI",
+       "insc": "4:07.90 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "4:09.34",
+       "nome": "Anna, FOMINA",
+       "insc": "4:09.34 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "4:10.24",
+       "nome": "Giulia, RAMATELLI",
+       "insc": "4:10.24 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "4:14.17",
+       "nome": "Ema Jeronimo, CONCEICAO",
+       "insc": "4:14.17 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "4:22.40",
+       "nome": "Carolina Vizinho, CABRAL",
+       "insc": "4:22.40 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "4:22.86",
+       "nome": "Maria Gomes, NEVES",
+       "insc": "4:22.86 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "4:26.30",
+       "nome": "Maria Ornelas, ARMAS",
+       "insc": "4:26.30 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "4:26.96",
+       "nome": "Camila Duarte, MARCELO",
+       "insc": "4:26.96 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "4:31.94",
+       "nome": "Sara Sofia, ALVES",
+       "insc": "4:31.94 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "4:32.63",
+       "nome": "Maria Luis, SA",
+       "insc": "4:32.63 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "4:33.15",
+       "nome": "Alana Costa, MATIAS",
+       "insc": "4:33.15 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "4:37.38",
+       "nome": "Maria Rita, CUNHA",
+       "insc": "4:37.38 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "4:46.03",
+       "nome": "Erika, KVAAL",
+       "insc": "4:46.03 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "5:08.15",
+       "nome": "Ines Rua, FERNANDES",
+       "insc": "5:08.15 25m"
+      }
+     ],
+     "50m Mariposa": [
+      {
+       "clube": "Benfica",
+       "tempo": "26.65",
+       "nome": "Alix Genevieve, PREDINE",
+       "insc": "26.65 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "26.68",
+       "nome": "Zara Alejandra, ROJAS",
+       "insc": "26.68 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "26.90",
+       "nome": "Ana Pinho, RODRIGUES",
+       "insc": "26.90 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "27.24",
+       "nome": "Rafaela Gomes, AZEVEDO",
+       "insc": "27.24 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "27.66",
+       "nome": "Maria Carolina, ALMEIDA",
+       "insc": "27.66 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "28.58",
+       "nome": "Uxia Romero, COSTA",
+       "insc": "28.58 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "29.11",
+       "nome": "Luisa Ponte, JORGE",
+       "insc": "29.11 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "29.11",
+       "nome": "Laura Espinola, BARBEITO",
+       "insc": "29.11 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "29.68",
+       "nome": "Leonor Cioga, MOREIRA",
+       "insc": "29.68 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "30.05",
+       "nome": "Angela Rodrigues, REBELO",
+       "insc": "30.05 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "30.13",
+       "nome": "Madalena Rodrigues, TOME",
+       "insc": "30.13 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "30.30",
+       "nome": "Leonor Santos, SILVA",
+       "insc": "30.30 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "30.37",
+       "nome": "Matilde Catroga, MARQUES",
+       "insc": "30.37 25m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "31.40",
+       "nome": "Francisca Sousa, BRANCO",
+       "insc": "31.40 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "34.54",
+       "nome": "Marta Cabral, GOMES",
+       "insc": "34.54 25m"
+      }
+     ],
+     "100m Costas": [
+      {
+       "clube": "Benfica",
+       "tempo": "57.79",
+       "nome": "Camila Rodrigues, REBELO",
+       "insc": "57.79 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "1:01.63",
+       "nome": "Ana Margarida, GUEDES",
+       "insc": "1:01.63 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "1:01.64",
+       "nome": "Carolina Ratola, TAVEIRA",
+       "insc": "1:01.64 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "1:02.61",
+       "nome": "Maria Ferreira, MOURA",
+       "insc": "1:02.61 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "1:02.85",
+       "nome": "Luana Cardoso, MAGALHAES",
+       "insc": "1:02.85 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "1:04.10",
+       "nome": "Luana Correia, RODRIGUES",
+       "insc": "1:07.79 50m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "1:04.18",
+       "nome": "Joana Nunes, CARDEAL",
+       "insc": "1:04.18 25m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "1:04.37",
+       "nome": "Matilde Brandao, CARVALHO",
+       "insc": "1:04.37 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "1:05.30",
+       "nome": "Sofia Vega, GOMES",
+       "insc": "1:05.30 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "1:05.50",
+       "nome": "Catarina Castro, CASALINHO",
+       "insc": "1:05.50 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "1:06.06",
+       "nome": "Beatriz Alexandra, ROLIM",
+       "insc": "1:06.06 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "1:06.80",
+       "nome": "Leonor Carnide, SILVA",
+       "insc": "1:06.80 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "1:07.81",
+       "nome": "Maria Ines, MONJARDINO",
+       "insc": "1:07.81 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "1:08.62",
+       "nome": "Dania Simoes, RODRIGUES",
+       "insc": "1:08.62 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "1:10.57",
+       "nome": "Polina, ZABELINA",
+       "insc": "1:10.57 25m"
+      }
+     ],
+     "200m Estilos": [
+      {
+       "clube": "Benfica",
+       "tempo": "2:10.65",
+       "nome": "Camille Amelie, TISSANDIE",
+       "insc": "2:10.65 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "2:11.81",
+       "nome": "Mariana Pacheco, CUNHA",
+       "insc": "2:11.81 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "2:14.69",
+       "nome": "Maria Luiza, PESSANHA",
+       "insc": "2:14.69 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "2:20.62",
+       "nome": "Carolina Pereira, VIANA",
+       "insc": "2:20.62 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "2:23.85",
+       "nome": "Sofia Monteiro, UVA",
+       "insc": "NT",
+       "obs": "NT · assumido no top 5 (5.º lugar)"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "2:23.86",
+       "nome": "Valeria, KOSLOVA",
+       "insc": "2:23.86 25m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "2:25.23",
+       "nome": "Beatriz Alves, AMBRUS",
+       "insc": "2:25.23 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "2:25.59",
+       "nome": "Beatriz Nunes, CARDEAL",
+       "insc": "2:25.59 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "2:25.60",
+       "nome": "Raquel Sofia, BRAS",
+       "insc": "2:30.98 50m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "2:27.06",
+       "nome": "Carolina Sofia, MARTINS",
+       "insc": "2:27.06 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "2:27.95",
+       "nome": "Maria Emilia, ALMEIDA",
+       "insc": "2:27.95 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "2:30.29",
+       "nome": "Francisca Macedo, LOPES",
+       "insc": "2:30.29 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "2:30.73",
+       "nome": "Laura Duarte, NEVES",
+       "insc": "2:30.73 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "2:34.02",
+       "nome": "Maria Silva, POETA",
+       "insc": "2:34.02 25m"
+      }
+     ],
+     "4x100m Livres": [
+      {
+       "clube": "Sporting",
+       "tempo": "3:42.27",
+       "nome": "Sporting 1",
+       "insc": "3:42.27"
+      },
+      {
+       "clube": "Benfica",
+       "tempo": "3:45.55",
+       "nome": "Benfica 1",
+       "insc": "3:45.55"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "3:52.79",
+       "nome": "Galitos / Bresimar 1",
+       "insc": "3:52.79"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "3:54.38",
+       "nome": "Condeixa Aqua Clube 1",
+       "insc": "3:54.38"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "3:55.01",
+       "nome": "Sport Alges e Dafundo 1",
+       "insc": "NT",
+       "obs": "NT · assumido no top 5 (5.º lugar)"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "3:56.33",
+       "nome": "Porto 1",
+       "insc": "3:56.33"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "3:57.29",
+       "nome": "Fluvial Portuense 1",
+       "insc": "3:57.29"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "3:57.35",
+       "nome": "Naval Do Funchal 1",
+       "insc": "3:57.35"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "4:00.76",
+       "nome": "Colegio Efanor 1",
+       "insc": "4:00.76"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "4:01.48",
+       "nome": "Louzan Natacao/EFAPEL 1",
+       "insc": "4:01.48"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "4:02.56",
+       "nome": "Palmela Desporto 1",
+       "insc": "4:02.56"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "4:03.63",
+       "nome": "Os Belenenses 1",
+       "insc": "4:03.63"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "4:05.00",
+       "nome": "ADRCCI Monte Maior 1",
+       "insc": "4:05.00"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "4:14.59",
+       "nome": "Braga 1",
+       "insc": "4:14.59"
+      }
+     ],
+     "200m Mariposa": [
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "2:09.23",
+       "nome": "Ines Jacinto, HENRIQUES",
+       "insc": "2:09.23 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "2:09.54",
+       "nome": "Maria Luiza, PESSANHA",
+       "insc": "2:09.54 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "2:09.63",
+       "nome": "Mariana Pacheco, CUNHA",
+       "insc": "2:09.63 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "2:10.22",
+       "nome": "Maria Ferreira, MOURA",
+       "insc": "2:10.22 25m"
+      },
+      {
+       "clube": "Benfica",
+       "tempo": "2:12.55",
+       "nome": "Camille Amelie, TISSANDIE",
+       "insc": "2:12.55 25m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "2:13.71",
+       "nome": "Angelica Maria, ANDRE",
+       "insc": "2:13.71 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "2:16.42",
+       "nome": "Maria Jardim, FIDALGO",
+       "insc": "2:16.42 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "2:16.48",
+       "nome": "Beatriz Nunes, CARDEAL",
+       "insc": "2:16.48 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "2:22.89",
+       "nome": "Maria Emilia, ALMEIDA",
+       "insc": "2:22.89 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "2:26.92",
+       "nome": "Benedita Gomes, PRATA",
+       "insc": "2:26.92 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "2:28.59",
+       "nome": "Maria Madalena, BENTO",
+       "insc": "2:28.59 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "2:32.06",
+       "nome": "Valeria, KOSLOVA",
+       "insc": "2:32.06 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "2:33.48",
+       "nome": "Matilde Lopes, FIALHO",
+       "insc": "2:33.48 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "2:37.25",
+       "nome": "Leonor Santos, SILVA",
+       "insc": "2:37.25 25m"
+      }
+     ],
+     "100m Bruços": [
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "1:08.99",
+       "nome": "Claudia Ferreira, BORGES",
+       "insc": "1:08.99 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "1:09.80",
+       "nome": "Madalena Reis, CERDEIRA",
+       "insc": "1:09.80 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "1:10.84",
+       "nome": "Beatriz Maciel, PEREIRA",
+       "insc": "1:10.84 25m"
+      },
+      {
+       "clube": "Benfica",
+       "tempo": "1:11.09",
+       "nome": "Leonor Peso, PARENTE",
+       "insc": "1:11.09 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "1:11.87",
+       "nome": "Lidiana Correia, RODRIGUES",
+       "insc": "1:13.91 50m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "1:12.59",
+       "nome": "Eva Alexandra, COUTINHO",
+       "insc": "1:12.59 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "1:13.36",
+       "nome": "Maria Neto, SIMOES",
+       "insc": "1:13.36 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "1:13.68",
+       "nome": "N'Hara Estevao, FERNANDES",
+       "insc": "1:13.68 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "1:13.75",
+       "nome": "Rita Canas, BRITO",
+       "insc": "1:13.75 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "1:15.08",
+       "nome": "Pauline, RINGUE",
+       "insc": "1:15.08 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "1:15.42",
+       "nome": "Laura Duarte, NEVES",
+       "insc": "1:15.42 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "1:16.23",
+       "nome": "Beatriz Silva, GOMES",
+       "insc": "1:16.23 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "1:17.44",
+       "nome": "Margarida Nunes, MAIO",
+       "insc": "1:17.44 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "1:17.68",
+       "nome": "Violeta Bernardo, FERREIRA",
+       "insc": "1:17.68 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "1:19.49",
+       "nome": "Lara Rodrigues, VASCONCELOS",
+       "insc": "1:19.49 25m"
+      }
+     ],
+     "200m Livres": [
+      {
+       "clube": "Sporting",
+       "tempo": "1:56.73",
+       "nome": "Anna, FOMINA",
+       "insc": "1:56.73 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "1:58.02",
+       "nome": "Ema Jeronimo, CONCEICAO",
+       "insc": "1:58.02 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "1:58.66",
+       "nome": "Giulia, RAMATELLI",
+       "insc": "1:58.66 25m"
+      },
+      {
+       "clube": "Benfica",
+       "tempo": "1:59.11",
+       "nome": "Rita Barros, FRISCHKNECHT",
+       "insc": "1:59.11 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "1:59.48",
+       "nome": "Joana Nunes, CARDEAL",
+       "insc": "1:59.48 25m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "2:00.86",
+       "nome": "Angela Guillen, MARTINEZ",
+       "insc": "2:00.86 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "2:02.61",
+       "nome": "Maria Gomes, NEVES",
+       "insc": "2:02.61 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "2:04.95",
+       "nome": "Carolina Vizinho, CABRAL",
+       "insc": "2:04.95 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "2:05.82",
+       "nome": "Margarida Sobral, PIMENTA",
+       "insc": "2:05.82 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "2:07.76",
+       "nome": "Maria Jardim, FIDALGO",
+       "insc": "2:07.76 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "2:07.79",
+       "nome": "Maria Luis, SA",
+       "insc": "2:07.79 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "2:08.49",
+       "nome": "Alana Costa, MATIAS",
+       "insc": "2:08.49 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "2:10.27",
+       "nome": "Iris Pereira, CARRAO",
+       "insc": "2:10.27 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "2:10.36",
+       "nome": "Madalena Valente, MOREIRA",
+       "insc": "2:10.36 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "2:11.57",
+       "nome": "Maria Manuel, BRAZ",
+       "insc": "2:11.57 25m"
+      }
+     ],
+     "4x100m Estilos": [
+      {
+       "clube": "Benfica",
+       "tempo": "4:03.67",
+       "nome": "Benfica 1",
+       "insc": "4:03.67"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "4:05.43",
+       "nome": "Sporting 1",
+       "insc": "4:05.43"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "4:08.38",
+       "nome": "Braga 1",
+       "insc": "4:08.38"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "4:18.77",
+       "nome": "Colegio Efanor 1",
+       "insc": "4:18.77"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "4:18.92",
+       "nome": "Sport Alges e Dafundo 1",
+       "insc": "NT",
+       "obs": "NT · assumido no top 5 (5.º lugar)"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "4:18.93",
+       "nome": "Naval Do Funchal 1",
+       "insc": "4:18.93"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "4:19.28",
+       "nome": "Condeixa Aqua Clube 1",
+       "insc": "4:19.28"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "4:20.33",
+       "nome": "Porto 1",
+       "insc": "4:20.33"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "4:21.17",
+       "nome": "Os Belenenses 1",
+       "insc": "4:21.17"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "4:23.73",
+       "nome": "Galitos / Bresimar 1",
+       "insc": "4:23.73"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "4:25.89",
+       "nome": "Palmela Desporto 1",
+       "insc": "4:25.89"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "4:27.69",
+       "nome": "Fluvial Portuense 1",
+       "insc": "4:27.69"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "4:35.00",
+       "nome": "ADRCCI Monte Maior 1",
+       "insc": "4:35.00"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "4:35.41",
+       "nome": "Louzan Natacao/EFAPEL 1",
+       "insc": "4:35.41"
+      }
+     ],
+     "800m Livres": [
+      {
+       "clube": "Porto",
+       "tempo": "8:24.07",
+       "nome": "Angela Guillen, MARTINEZ",
+       "insc": "8:24.07 25m"
+      },
+      {
+       "clube": "Benfica",
+       "tempo": "8:26.82",
+       "nome": "Rebecca, RIMOLDI",
+       "insc": "8:26.82 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "8:40.48",
+       "nome": "Mariana Amaral, MENDES",
+       "insc": "8:40.48 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "8:43.43",
+       "nome": "Giulia, RAMATELLI",
+       "insc": "8:43.43 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "9:03.91",
+       "nome": "Camila Duarte, MARCELO",
+       "insc": "9:03.91 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "9:07.51",
+       "nome": "Maria Ornelas, ARMAS",
+       "insc": "9:07.51 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "9:09.18",
+       "nome": "Carolina Vizinho, CABRAL",
+       "insc": "9:09.18 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "9:11.59",
+       "nome": "Leticia Alves, CASTRO",
+       "insc": "9:11.59 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "9:23.60",
+       "nome": "Sara Sofia, ALVES",
+       "insc": "9:23.60 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "9:24.41",
+       "nome": "Maria Rita, CUNHA",
+       "insc": "9:24.41 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "9:26.55",
+       "nome": "Alana Costa, MATIAS",
+       "insc": "9:26.55 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "9:27.49",
+       "nome": "Matilde Paiva, CARDOSO",
+       "insc": "9:27.49 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "9:41.49",
+       "nome": "Raquel Sofia, BRAS",
+       "insc": "9:41.49 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "9:57.08",
+       "nome": "Sofia Monteiro, UVA",
+       "insc": "9:57.08 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "10:36.60",
+       "nome": "Ines Rua, FERNANDES",
+       "insc": "10:36.60 25m"
+      }
+     ],
+     "50m Livres": [
+      {
+       "clube": "Braga",
+       "tempo": "25.06",
+       "nome": "Ana Pinho, RODRIGUES",
+       "insc": "25.06 25m"
+      },
+      {
+       "clube": "Benfica",
+       "tempo": "25.40",
+       "nome": "Alix Genevieve, PREDINE",
+       "insc": "25.40 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "25.73",
+       "nome": "Rafaela Gomes, AZEVEDO",
+       "insc": "25.73 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "25.74",
+       "nome": "Laura Espinola, BARBEITO",
+       "insc": "25.74 25m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "26.17",
+       "nome": "Eva Alexandra, COUTINHO",
+       "insc": "26.17 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "26.56",
+       "nome": "Ana Carolina, NEVES",
+       "insc": "26.56 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "26.81",
+       "nome": "Carolina Miranda, FERNANDES",
+       "insc": "26.81 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "27.07",
+       "nome": "Leonor Nunes, CARDEAL",
+       "insc": "27.07 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "27.16",
+       "nome": "Leonor Carnide, SILVA",
+       "insc": "27.16 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "27.34",
+       "nome": "Matilde Catroga, MARQUES",
+       "insc": "27.34 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "27.46",
+       "nome": "Beatriz Alexandra, ROLIM",
+       "insc": "27.46 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "27.85",
+       "nome": "Vera Franca, JESUS",
+       "insc": "27.85 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "28.69",
+       "nome": "Madeline Olivia, SEXTON",
+       "insc": "28.69 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "29.52",
+       "nome": "Raquel Alexandra, CANCELA",
+       "insc": "29.52 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "29.60",
+       "nome": "Madalena Valente, MOREIRA",
+       "insc": "29.60 25m"
+      }
+     ],
+     "200m Bruços": [
+      {
+       "clube": "Porto",
+       "tempo": "2:28.95",
+       "nome": "Angelica Maria, ANDRE",
+       "insc": "2:28.95 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "2:29.23",
+       "nome": "Madalena Reis, CERDEIRA",
+       "insc": "2:29.23 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "2:32.52",
+       "nome": "Claudia Ferreira, BORGES",
+       "insc": "2:32.52 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "2:34.41",
+       "nome": "Beatriz Maciel, PEREIRA",
+       "insc": "2:34.41 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "2:34.55",
+       "nome": "Lidiana Correia, RODRIGUES",
+       "insc": "2:34.55 25m"
+      },
+      {
+       "clube": "Benfica",
+       "tempo": "2:36.76",
+       "nome": "Maria Duarte, CARVALHO",
+       "insc": "2:36.76 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "2:40.44",
+       "nome": "Maria Neto, SIMOES",
+       "insc": "2:40.44 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "2:42.26",
+       "nome": "Francisca Macedo, LOPES",
+       "insc": "2:42.26 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "2:43.51",
+       "nome": "Rita Canas, BRITO",
+       "insc": "2:43.51"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "2:45.56",
+       "nome": "Maria Franco, FERRO",
+       "insc": "2:45.56 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "2:45.91",
+       "nome": "N'Hara Estevao, FERNANDES",
+       "insc": "2:45.91 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "2:47.27",
+       "nome": "Carlota Ganito, SANTOS",
+       "insc": "2:47.27 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "2:50.68",
+       "nome": "Margarida Nunes, MAIO",
+       "insc": "2:50.68 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "2:51.57",
+       "nome": "Beatriz Silva, GOMES",
+       "insc": "2:51.57 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "3:14.13",
+       "nome": "Leonor Matias, ROSA",
+       "insc": "3:14.13 25m"
+      }
+     ],
+     "50m Costas": [
+      {
+       "clube": "Benfica",
+       "tempo": "27.16",
+       "nome": "Camila Rodrigues, REBELO",
+       "insc": "27.16 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "27.73",
+       "nome": "Rafaela Gomes, AZEVEDO",
+       "insc": "27.73 25m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "28.87",
+       "nome": "Matilde Brandao, CARVALHO",
+       "insc": "28.87 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "29.11",
+       "nome": "Carolina Ratola, TAVEIRA",
+       "insc": "29.11 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "29.16",
+       "nome": "Ana Margarida, GUEDES",
+       "insc": "29.16 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "29.71",
+       "nome": "Luana Correia, RODRIGUES",
+       "insc": "31.63 50m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "29.99",
+       "nome": "Matilde Lopes, FIALHO",
+       "insc": "29.99 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "30.43",
+       "nome": "Catarina Castro, CASALINHO",
+       "insc": "30.43 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "30.68",
+       "nome": "Beatriz Machado, SILVA",
+       "insc": "30.68 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "30.72",
+       "nome": "Leonor Carnide, SILVA",
+       "insc": "30.72 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "30.76",
+       "nome": "Sofia Vega, GOMES",
+       "insc": "30.76 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "30.78",
+       "nome": "Maria Ines, MONJARDINO",
+       "insc": "30.78 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "31.34",
+       "nome": "Leonor Nunes, CARDEAL",
+       "insc": "31.34 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "31.49",
+       "nome": "Dania Simoes, RODRIGUES",
+       "insc": "31.49 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "32.37",
+       "nome": "Ana Carolina, NEVES",
+       "insc": "32.37 25m"
+      }
+     ],
+     "100m Mariposa": [
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "57.93",
+       "nome": "Mariana Pacheco, CUNHA",
+       "insc": "57.93 25m"
+      },
+      {
+       "clube": "Benfica",
+       "tempo": "58.08",
+       "nome": "Alix Genevieve, PREDINE",
+       "insc": "58.08 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "59.53",
+       "nome": "Maria Ferreira, MOURA",
+       "insc": "59.53 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "1:00.25",
+       "nome": "Ines Jacinto, HENRIQUES",
+       "insc": "1:00.25 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "1:00.26",
+       "nome": "Ana Margarida, GUEDES",
+       "insc": "1:00.26 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "1:00.43",
+       "nome": "Zara Alejandra, ROJAS",
+       "insc": "1:00.43 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "1:01.18",
+       "nome": "Maria Jardim, FIDALGO",
+       "insc": "1:03.37 50m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "1:03.53",
+       "nome": "Maria Carolina, ALMEIDA",
+       "insc": "1:03.53 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "1:03.55",
+       "nome": "Beatriz Nunes, CARDEAL",
+       "insc": "1:03.55 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "1:03.68",
+       "nome": "Maria Madalena, BENTO",
+       "insc": "1:03.68 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "1:04.79",
+       "nome": "Uxia Romero, COSTA",
+       "insc": "1:04.79 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "1:05.85",
+       "nome": "Carolina Sofia, MARTINS",
+       "insc": "1:05.85 25m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "1:06.16",
+       "nome": "Francisca Sousa, BRANCO",
+       "insc": "1:06.16 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "1:07.76",
+       "nome": "Leonor Santos, SILVA",
+       "insc": "1:07.76 25m"
+      }
+     ],
+     "400m Estilos": [
+      {
+       "clube": "Benfica",
+       "tempo": "4:38.02",
+       "nome": "Camille Amelie, TISSANDIE",
+       "insc": "4:38.02 25m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "4:43.36",
+       "nome": "Angelica Maria, ANDRE",
+       "insc": "4:43.36 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "4:43.83",
+       "nome": "Ines Jacinto, HENRIQUES",
+       "insc": "4:43.83 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "4:45.75",
+       "nome": "Mariana Amaral, MENDES",
+       "insc": "4:45.75 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "5:02.00",
+       "nome": "Valeria, KOSLOVA",
+       "insc": "5:02.00 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "5:06.24",
+       "nome": "Francisca Macedo, LOPES",
+       "insc": "5:06.24 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "5:07.14",
+       "nome": "Camila Duarte, MARCELO",
+       "insc": "5:07.14 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "5:08.29",
+       "nome": "Raquel Sofia, BRAS",
+       "insc": "5:18.15 50m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "5:09.52",
+       "nome": "Maria Rita, CUNHA",
+       "insc": "5:09.52 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "5:10.31",
+       "nome": "Maria Luis, DUARTE",
+       "insc": "5:10.31 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "5:21.47",
+       "nome": "Maria Silva, POETA",
+       "insc": "5:21.47 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "5:21.65",
+       "nome": "Carolina Escrevente, GUERRA",
+       "insc": "5:21.65 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "5:21.79",
+       "nome": "Maria Franco, FERRO",
+       "insc": "5:21.79 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "5:22.26",
+       "nome": "Maria Ornelas, ARMAS",
+       "insc": "5:22.26 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "5:29.45",
+       "nome": "Carolina Sofia, MARTINS",
+       "insc": "5:29.45 25m"
+      }
+     ],
+     "100m Livres": [
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "54.28",
+       "nome": "Ema Jeronimo, CONCEICAO",
+       "insc": "54.28 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "55.01",
+       "nome": "Anna, FOMINA",
+       "insc": "55.01 25m"
+      },
+      {
+       "clube": "Benfica",
+       "tempo": "55.82",
+       "nome": "Rita Barros, FRISCHKNECHT",
+       "insc": "55.82 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "56.75",
+       "nome": "Zara Alejandra, ROJAS",
+       "insc": "56.75 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "58.19",
+       "nome": "Leonor Nunes, CARDEAL",
+       "insc": "58.19 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "59.01",
+       "nome": "Ana Carolina, NEVES",
+       "insc": "59.01 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "59.07",
+       "nome": "Zoe Pinho, NUNES",
+       "insc": "59.07 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "59.31",
+       "nome": "Matilde Catroga, MARQUES",
+       "insc": "59.31 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "59.76",
+       "nome": "Beatriz Maciel, PEREIRA",
+       "insc": "59.76 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "1:00.23",
+       "nome": "Iris Pereira, CARRAO",
+       "insc": "1:00.23 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "1:00.55",
+       "nome": "Maria Manuel, BRAZ",
+       "insc": "1:00.55 25m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "1:00.58",
+       "nome": "Beatriz Alves, AMBRUS",
+       "insc": "1:00.58 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "1:00.88",
+       "nome": "Madeline Olivia, SEXTON",
+       "insc": "1:00.88 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "1:01.16",
+       "nome": "Dania Simoes, RODRIGUES",
+       "insc": "1:01.16 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "1:01.86",
+       "nome": "Madalena Valente, MOREIRA",
+       "insc": "1:01.86 25m"
+      }
+     ],
+     "200m Costas": [
+      {
+       "clube": "Benfica",
+       "tempo": "2:03.51",
+       "nome": "Camila Rodrigues, REBELO",
+       "insc": "2:03.51 25m"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "2:09.87",
+       "nome": "Maria Gomes, NEVES",
+       "insc": "2:09.87 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "2:12.03",
+       "nome": "Maria Luiza, PESSANHA",
+       "insc": "2:12.03 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "2:13.38",
+       "nome": "Luana Cardoso, MAGALHAES",
+       "insc": "2:13.38 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "2:15.17",
+       "nome": "Carolina Ratola, TAVEIRA",
+       "insc": "2:15.17 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "2:17.94",
+       "nome": "Joana Nunes, CARDEAL",
+       "insc": "2:17.94 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "2:18.62",
+       "nome": "Luana Correia, RODRIGUES",
+       "insc": "2:25.48 50m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "2:21.42",
+       "nome": "Maria Lopes, AMADO",
+       "insc": "2:21.42 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "2:22.80",
+       "nome": "Catarina Castro, CASALINHO",
+       "insc": "2:22.80 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "2:22.94",
+       "nome": "Matilde Lopes, FIALHO",
+       "insc": "2:22.94 25m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "2:23.92",
+       "nome": "Matilde Brandao, CARVALHO",
+       "insc": "2:23.92 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "2:28.81",
+       "nome": "Maria Silva, POETA",
+       "insc": "2:28.81 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "2:32.58",
+       "nome": "Polina, ZABELINA",
+       "insc": "2:32.58 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "2:42.69",
+       "nome": "Kateryna, DZYAKANAVA",
+       "insc": "2:50.75 50m"
+      }
+     ],
+     "50m Bruços": [
+      {
+       "clube": "Braga",
+       "tempo": "29.98",
+       "nome": "Ana Pinho, RODRIGUES",
+       "insc": "29.98 25m"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "32.12",
+       "nome": "Claudia Ferreira, BORGES",
+       "insc": "32.12 25m"
+      },
+      {
+       "clube": "Benfica",
+       "tempo": "32.15",
+       "nome": "Leonor Peso, PARENTE",
+       "insc": "32.15 25m"
+      },
+      {
+       "clube": "Gcvr",
+       "tempo": "32.76",
+       "nome": "Maria Manuel, BRAZ",
+       "insc": "32.76 25m"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "32.90",
+       "nome": "Lidiana Correia, RODRIGUES",
+       "insc": "33.82 50m"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "33.14",
+       "nome": "Eva Alexandra, COUTINHO",
+       "insc": "33.14 25m"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "33.16",
+       "nome": "Madalena Reis, CERDEIRA",
+       "insc": "33.16 25m"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "33.36",
+       "nome": "N'Hara Estevao, FERNANDES",
+       "insc": "33.36 25m"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "33.75",
+       "nome": "Rita Canas, BRITO",
+       "insc": "33.75 25m"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "33.87",
+       "nome": "Laura Duarte, NEVES",
+       "insc": "33.87 25m"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "34.24",
+       "nome": "Pauline, RINGUE",
+       "insc": "34.24 25m"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "34.47",
+       "nome": "Beatriz Silva, GOMES",
+       "insc": "34.47 25m"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "34.57",
+       "nome": "Raquel Domingues, RE",
+       "insc": "34.57 25m"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "34.80",
+       "nome": "Maria Neto, SIMOES",
+       "insc": "34.80 25m"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "35.08",
+       "nome": "Violeta Bernardo, FERREIRA",
+       "insc": "35.08 25m"
+      }
+     ],
+     "4x200m Livres": [
+      {
+       "clube": "Benfica",
+       "tempo": "7:59.96",
+       "nome": "Benfica 1",
+       "insc": "7:59.96"
+      },
+      {
+       "clube": "Sporting",
+       "tempo": "8:03.62",
+       "nome": "Sporting 1",
+       "insc": "8:03.62"
+      },
+      {
+       "clube": "Condeixa Aqua Clube",
+       "tempo": "8:23.00",
+       "nome": "Condeixa Aqua Clube 1",
+       "insc": "8:23.00"
+      },
+      {
+       "clube": "Sport Alges e Dafundo",
+       "tempo": "8:30.35",
+       "nome": "Sport Alges e Dafundo 1",
+       "insc": "NT",
+       "obs": "NT · assumido no top 5 (5.º lugar)"
+      },
+      {
+       "clube": "Galitos / Bresimar",
+       "tempo": "8:30.36",
+       "nome": "Galitos / Bresimar 1",
+       "insc": "8:30.36"
+      },
+      {
+       "clube": "Naval Do Funchal",
+       "tempo": "8:32.24",
+       "nome": "Naval Do Funchal 1",
+       "insc": "8:32.24"
+      },
+      {
+       "clube": "Porto",
+       "tempo": "8:34.84",
+       "nome": "Porto 1",
+       "insc": "8:34.84"
+      },
+      {
+       "clube": "Braga",
+       "tempo": "8:39.13",
+       "nome": "Braga 1",
+       "insc": "8:39.13"
+      },
+      {
+       "clube": "Os Belenenses",
+       "tempo": "8:42.11",
+       "nome": "Os Belenenses 1",
+       "insc": "8:42.11"
+      },
+      {
+       "clube": "Fluvial Portuense",
+       "tempo": "8:42.12",
+       "nome": "Fluvial Portuense 1",
+       "insc": "8:42.12"
+      },
+      {
+       "clube": "Colegio Efanor",
+       "tempo": "8:43.44",
+       "nome": "Colegio Efanor 1",
+       "insc": "8:43.44"
+      },
+      {
+       "clube": "Palmela Desporto",
+       "tempo": "8:45.51",
+       "nome": "Palmela Desporto 1",
+       "insc": "8:45.51"
+      },
+      {
+       "clube": "Louzan Natacao/EFAPEL",
+       "tempo": "8:47.71",
+       "nome": "Louzan Natacao/EFAPEL 1",
+       "insc": "8:47.71"
+      },
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "9:00.00",
+       "nome": "ADRCCI Monte Maior 1",
+       "insc": "9:00.00"
+      }
+     ]
+    },
+    "foca": {
+     "400m Livres": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "4:04.91",
+       "nome": "Francisca Soares, MARTINS",
+       "insc": "4:04.91 25m"
+      }
+     ],
+     "50m Mariposa": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "29.65",
+       "nome": "Isilda Raquel, GOMES",
+       "insc": "29.65 25m"
+      }
+     ],
+     "100m Costas": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "1:06.33",
+       "nome": "Maria Joao, FERREIRA",
+       "insc": "1:06.33 25m"
+      }
+     ],
+     "200m Estilos": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "2:24.69",
+       "nome": "Ana Beatriz, VIEIRA",
+       "insc": "2:24.69 25m"
+      }
+     ],
+     "4x100m Livres": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "3:55.02",
+       "nome": "FOCA Quinta Da Lixa - Cnf 1",
+       "insc": "3:55.02"
+      }
+     ],
+     "200m Mariposa": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "2:16.00",
+       "nome": "Francisca Soares, MARTINS",
+       "insc": "2:16.00 25m"
+      }
+     ],
+     "100m Bruços": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "1:19.34",
+       "nome": "Laura Daniela, GOMES",
+       "insc": "1:19.34 25m"
+      }
+     ],
+     "200m Livres": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "2:04.42",
+       "nome": "Ana Beatriz, VIEIRA",
+       "insc": "2:04.42 25m"
+      }
+     ],
+     "4x100m Estilos": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "4:25.60",
+       "nome": "FOCA Quinta Da Lixa - Cnf 1",
+       "insc": "4:25.60"
+      }
+     ],
+     "800m Livres": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "9:20.00",
+       "nome": "Mariana Fernandes, CUNHA",
+       "insc": "9:20.00 25m"
+      }
+     ],
+     "50m Livres": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "26.91",
+       "nome": "Ana Beatriz, VIEIRA",
+       "insc": "26.91 25m"
+      }
+     ],
+     "200m Bruços": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "2:51.84",
+       "nome": "Laura Daniela, GOMES",
+       "insc": "2:51.84 25m"
+      }
+     ],
+     "50m Costas": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "31.35",
+       "nome": "Maria Joao, FERREIRA",
+       "insc": "31.35 25m"
+      }
+     ],
+     "100m Mariposa": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "1:06.54",
+       "nome": "Isilda Raquel, GOMES",
+       "insc": "1:06.54 25m"
+      }
+     ],
+     "400m Estilos": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "5:13.64",
+       "nome": "Mariana Fernandes, CUNHA",
+       "insc": "5:13.64 25m"
+      }
+     ],
+     "100m Livres": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "54.83",
+       "nome": "Francisca Soares, MARTINS",
+       "insc": "54.83 25m"
+      }
+     ],
+     "200m Costas": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "2:20.93",
+       "nome": "Maria Joao, FERREIRA",
+       "insc": "2:20.93 25m"
+      }
+     ],
+     "50m Bruços": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "36.71",
+       "nome": "Beatriz Ribeiro, CUNHA",
+       "insc": "NT",
+       "obs": "NT na inscrição · usado o RP do site (36.71)"
+      }
+     ],
+     "4x200m Livres": [
+      {
+       "clube": "FOCA Quinta Da Lixa - Cnf",
+       "tempo": "8:22.13",
+       "nome": "FOCA Quinta Da Lixa - Cnf 1",
+       "insc": "8:22.13"
+      }
+     ]
+    },
+    "semTempo": {
+     "400m Livres": [],
+     "50m Mariposa": [],
+     "100m Costas": [],
+     "200m Estilos": [
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "NT",
+       "nome": "Margarida Sobral, PIMENTA",
+       "insc": "NT"
+      }
+     ],
+     "4x100m Livres": [
+      {
+       "clube": "Gcvr",
+       "tempo": "NT",
+       "nome": "Gcvr 1",
+       "insc": "NT"
+      }
+     ],
+     "200m Mariposa": [
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "NT",
+       "nome": "Marta Lima, PIMENTEL",
+       "insc": "NT"
+      }
+     ],
+     "100m Bruços": [],
+     "200m Livres": [],
+     "4x100m Estilos": [
+      {
+       "clube": "Gcvr",
+       "tempo": "NT",
+       "nome": "Gcvr 1",
+       "insc": "NT"
+      }
+     ],
+     "800m Livres": [],
+     "50m Livres": [],
+     "200m Bruços": [],
+     "50m Costas": [],
+     "100m Mariposa": [
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "NT",
+       "nome": "Margarida Sobral, PIMENTA",
+       "insc": "NT"
+      }
+     ],
+     "400m Estilos": [],
+     "100m Livres": [],
+     "200m Costas": [
+      {
+       "clube": "ADRCCI Monte Maior",
+       "tempo": "NT",
+       "nome": "Maria Ines, MONJARDINO",
+       "insc": "NT"
+      }
+     ],
+     "50m Bruços": [],
+     "4x200m Livres": [
+      {
+       "clube": "Gcvr",
+       "tempo": "NT",
+       "nome": "Gcvr 1",
+       "insc": "NT"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "2div",
