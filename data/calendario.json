@@ -7,7 +7,7 @@
   {"id": "2026-11-felgueiras-territorial", "nome": "Campeonato Territorial JJS", "inicio": "2026-11-13", "fim": "2026-11-15", "local": "Felgueiras", "piscina": 25, "tipo": "territorial"},
   {"id": "2026-11-mealhada-nacional", "nome": "Campeonato Nacional 2.ª Divisão Masculinos", "inicio": "2026-11-28", "fim": "2026-11-29", "local": "Mealhada", "piscina": 25, "tipo": "nacional", "resultados": "2026-11-mealhada-nacional"},
   {"id": "2026-12-braganca-zonal", "nome": "Torneio Zonal Juvenis", "inicio": "2026-12-04", "fim": "2026-12-06", "local": "Bragança", "piscina": 25, "tipo": "zonal", "resultados": "2026-12-braganca-zonal"},
-  {"id": "2026-12-tomar-nacional", "nome": "Campeonato Nacional PC Juniores e Seniores", "inicio": "2026-12-10", "fim": "2026-12-13", "local": "Tomar", "piscina": 25, "tipo": "nacional"},
+  {"id": "2026-12-tomar-nacional", "nome": "Campeonato Nacional PC Juniores e Seniores", "inicio": "2026-12-10", "fim": "2026-12-13", "local": "Tomar", "piscina": 25, "tipo": "nacional", "resultados": "2026-12-tomar-nacional-jun-sen"},
   {"id": "2026-12-albufeira-nacional", "nome": "Campeonato Nacional 1.ª Divisão Femininos", "inicio": "2026-12-19", "fim": "2026-12-20", "local": "Albufeira", "piscina": 25, "tipo": "nacional"},
   {"id": "2027-02-povoa-meeting", "nome": "Meeting Póvoa", "inicio": "2027-02-06", "fim": "2027-02-07", "local": "Póvoa", "piscina": 50, "tipo": "meeting"},
   {"id": "2027-02-jamor-meeting", "nome": "Meeting Lisboa", "inicio": "2027-02-13", "fim": "2027-02-14", "local": "Jamor", "piscina": 50, "tipo": "meeting", "obs": "Confirmar presença"},
