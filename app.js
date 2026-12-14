@@ -506,7 +506,7 @@ function secEquipa(c) {
   const linhas = (q.tabela || []).map(x => `<tr class="${nosso(x) ? 'nosso' : ''}"><td class="n">${x.lugar}.º</td><td>${esc(x.clube)}</td><td class="n">${x.pontos}</td></tr>`).join('');
   return `<p><strong>${q.classificacao}.º lugar em ${q.clubes} clubes, com ${q.pontos} pontos</strong>${ses.length ? ` · por sessão: ${ses.map(s => `${s}.ª ${q.porSessao[s]}`).join(' · ')}` : ''}.</p>
     <div class="tab-wrap"><table><thead><tr><th class="n">#</th><th>Clube</th><th class="n">Pontos</th></tr></thead><tbody>${linhas}</tbody></table></div>
-    <p class="ref-lbl">Pontos por prova: 1.º = N.º de clubes + 1; 2.º = N − 1; … último = 1; DSQ = 0. Calculado a partir dos resultados oficiais.</p>`;
+    <p class="ref-lbl">${esc(q.nota || 'Pontos por prova: 1.º = N.º de clubes + 1; 2.º = N − 1; … último = 1; DSQ = 0. Calculado a partir dos resultados oficiais.')}</p>`;
 }
 
 function vistaComp(id, direcao = false) {
@@ -522,7 +522,7 @@ function vistaComp(id, direcao = false) {
   <section class="sec"><h2>Resumo</h2>${kpis(resumo(ls), estDe(new Set([id])))}</section>
   ${direcao ? `<section class="sec"><h2>Mérito desportivo · prémios do município (RADA)</h2>${secPremios(c, ls, estDe(new Set([id])))}</section>` : ''}
   ${combDe(c).length ? `<section class="sec"><h2>Classificação ${esc(c.combinado.nome || 'combinada')}</h2>${secCombinado(c)}</section>` : ''}
-  ${c.equipa && ESTADO.grupo === 'abs' ? `<section class="sec"><h2>Classificação por equipas</h2>${secEquipa(c)}</section>` : ''}
+  ${c.equipa ? `<section class="sec"><h2>Classificação por equipas</h2>${secEquipa(c)}</section>` : ''}
   <section class="sec"><h2>Provas nadadas / RP por escalão</h2>${tabRelacao(ls, 'escalao', 'Escalão')}</section>
   <section class="sec"><h2>Provas nadadas / RP por nadador</h2>${tabRelacao(ls, 'nadador', 'Nadador')}</section>
   <section class="sec quebra"><h2>Classificações por prova e categoria</h2>${classificacoes(c, ls, estDe(new Set([id])))}</section>
@@ -635,7 +635,7 @@ async function excelComp(id) {
     pctCol(folha(wb, 'Por escalão', relCab('Escalão'), relLinhas(ls, 'escalao')), 6);
     pctCol(folha(wb, 'Por nadador', relCab('Nadador'), relLinhas(ls, 'nadador')), 6);
     const cb = combDe(c);
-    if (c.equipa && ESTADO.grupo === 'abs') folha(wb, 'Equipas', ['Lugar', 'Clube', 'Pontos'], c.equipa.tabela.map(x => [x.lugar, x.clube, x.pontos]));
+    if (c.equipa) folha(wb, 'Equipas', ['Lugar', 'Clube', 'Pontos'], c.equipa.tabela.map(x => [x.lugar, x.clube, x.pontos]));
     if (cb.length) folha(wb, c.combinado.nome || 'Combinada', ['Género', 'Categoria', 'Lugar', 'Classificados', 'Nadador', 'Ano', 'Pontos', 'Lugar Infantis', 'Situação'], [...cb].sort((a, b) => a.genero.localeCompare(b.genero) || porEscalao(a.categoria, b.categoria) || (a.lugar ?? 999) - (b.lugar ?? 999)).map(e => [e.genero === 'F' ? 'Femininos' : 'Masculinos', e.categoria, e.lugar ?? '', e.classificados ?? '', e.nadador, e.ano, e.pontos ?? '', e.lugarAbs ?? '', e.estado === 'OK' ? (e.obs || '') : e.estado === 'WDR' ? 'Não nadou (WDR)' : 'Sem classificação (DSQ numa prova)']));
     folha(wb, 'Classificações', ['Categoria', 'Lugar', 'Nadador', 'Prova', 'Tempo'], [...ls].sort((a, b) => porEscalao(a.categoria, b.categoria) || (a.lugar ?? 999) - (b.lugar ?? 999)).map(l => [l.categoria, l.lugar, l.nadador, l.prova, l.res != null ? fmt(l.res) : l.estado]));
     folha(wb, 'Detalhe', detCab, detLinhas([...ls].sort((a, b) => a.nadador.localeCompare(b.nadador, 'pt') || a.nprova - b.nprova)));
