@@ -1530,6 +1530,8 @@ function vistaAoVivo(d, cab) {
     if (tPrev != null) ops.push({ clube: NOME_FOCA, t: tPrev });
     ops.sort((a, b) => a.t - b.t).forEach(o => { const lug = ops.findIndex(x => Math.abs(x.t - o.t) < 1e-6) + 1; prev[o.clube] = (prev[o.clube] || 0) + ptsLugar(lug, d.clubes); ((sP[o.clube] ||= {})[l.sessao] = (sP[o.clube][l.sessao] || 0) + ptsLugar(lug, d.clubes)); });
     if (tPrev == null && !l.estafeta && l.n) { prev[NOME_FOCA] = (prev[NOME_FOCA] || 0) + 1; ((sP[NOME_FOCA] ||= {})[l.sessao] = (sP[NOME_FOCA][l.sessao] || 0) + 1); }
+    const pNT = usaEntry(d) ? d.entry?.ptsSemTempo : null;
+    if (pNT) for (const o of d.entry.semTempo?.[l.prova] || []) { prev[o.clube] = (prev[o.clube] || 0) + pNT; ((sP[o.clube] ||= {})[l.sessao] = (sP[o.clube][l.sessao] || 0) + pNT); }
     return `<tr class="${l.estafeta ? 'est' : ''}"><td class="n">${l.sessao}.ª</td><td><strong>${esc(l.prova)}</strong></td><td>${esc(quemPrev)}</td><td class="t">${tPrev != null ? fmt(tPrev) : '—'}</td><td class="n">${lugPrev ?? '—'}.º</td><td class="n">${pPrev}</td><td class="n">—</td><td><span class="chip">Por realizar</span></td></tr>`;
   }).join('');
   const clubes = new Set([...Object.keys(reais), ...Object.keys(prev), ...(d.entry ? [] : d.base.classificacao.map(c => c.clube)), NOME_FOCA]);
