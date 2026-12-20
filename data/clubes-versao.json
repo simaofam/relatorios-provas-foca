@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T12:50:00.000Z",
+ "atualizado": "2026-12-20T00:40:00.000Z",
  "indisponiveis": {
   "1div": [
    "Alice Miranda Cunha",
@@ -4556,6 +4556,542 @@
     ],
     "fonte": "live.swimrankings.net/11008 · ResultList_9",
     "em": "2026-12-19T12:50:00.000Z"
+   },
+   "200m Mariposa": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Maria Luiza, PESSANHA",
+      "clube": "Naval Do Funchal",
+      "tempo": "2:09.11",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Mariana Pacheco, CUNHA",
+      "clube": "Colegio Efanor",
+      "tempo": "2:09.68",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Maria Ferreira, MOURA",
+      "clube": "Sporting",
+      "tempo": "2:11.12",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Ines Jacinto, HENRIQUES",
+      "clube": "Louzan Natacao/EFAPEL",
+      "tempo": "2:11.54",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Camille Amelie, TISSANDIE",
+      "clube": "Benfica",
+      "tempo": "2:12.27",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Angelica Maria, ANDRE",
+      "clube": "Porto",
+      "tempo": "2:12.35",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Francisca Soares, MARTINS",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "2:13.40",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Beatriz Nunes, CARDEAL",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "2:15.55",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Maria Jardim, FIDALGO",
+      "clube": "Os Belenenses",
+      "tempo": "2:16.74",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Maria Emilia, ALMEIDA",
+      "clube": "Galitos / Bresimar",
+      "tempo": "2:23.21",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Benedita Gomes, PRATA",
+      "clube": "Fluvial Portuense",
+      "tempo": "2:23.89",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Leticia Alves, CASTRO",
+      "clube": "Braga",
+      "tempo": "2:25.31",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Maria Madalena, BENTO",
+      "clube": "Sport Alges e Dafundo",
+      "tempo": "2:28.95",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Leonor Santos, SILVA",
+      "clube": "Gcvr",
+      "tempo": "2:33.89",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Matilde Lopes, FIALHO",
+      "clube": "Palmela Desporto",
+      "tempo": "2:36.95",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Marta Lima, PIMENTEL",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "2:43.81",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "live.swimrankings.net/11008 · ResultList_11",
+    "em": "2026-12-19T22:40:00.000Z"
+   },
+   "100m Bruços": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Madalena Reis, CERDEIRA",
+      "clube": "Sporting",
+      "tempo": "1:09.78",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Leonor Peso, PARENTE",
+      "clube": "Benfica",
+      "tempo": "1:10.22",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Eva Alexandra, COUTINHO",
+      "clube": "Porto",
+      "tempo": "1:10.25",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Claudia Ferreira, BORGES",
+      "clube": "Sport Alges e Dafundo",
+      "tempo": "1:10.28",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Lidiana Correia, RODRIGUES",
+      "clube": "Os Belenenses",
+      "tempo": "1:11.70",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Beatriz Maciel, PEREIRA",
+      "clube": "Braga",
+      "tempo": "1:11.97",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Maria Neto, SIMOES",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "1:12.83",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "N'Hara Estevao, FERNANDES",
+      "clube": "Colegio Efanor",
+      "tempo": "1:12.95",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Beatriz Silva, GOMES",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "1:13.07",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Laura Duarte, NEVES",
+      "clube": "Louzan Natacao/EFAPEL",
+      "tempo": "1:13.85",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Raquel Domingues, RE",
+      "clube": "Galitos / Bresimar",
+      "tempo": "1:13.98",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Rita Canas, BRITO",
+      "clube": "Palmela Desporto",
+      "tempo": "1:14.38",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Maria Franco, FERRO",
+      "clube": "Naval Do Funchal",
+      "tempo": "1:14.69",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Violeta Bernardo, FERREIRA",
+      "clube": "Fluvial Portuense",
+      "tempo": "1:15.06",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Margarida Nunes, MAIO",
+      "clube": "Gcvr",
+      "tempo": "1:16.56",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Laura Daniela, GOMES",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "1:19.18",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "live.swimrankings.net/11008 · ResultList_13",
+    "em": "2026-12-19T22:40:00.000Z"
+   },
+   "200m Livres": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Ema Jeronimo, CONCEICAO",
+      "clube": "Sport Alges e Dafundo",
+      "tempo": "1:58.31",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Giulia, RAMATELLI",
+      "clube": "Naval Do Funchal",
+      "tempo": "1:58.37",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Anna, FOMINA",
+      "clube": "Sporting",
+      "tempo": "1:58.42",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Joana Nunes, CARDEAL",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "1:58.75",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Rita Barros, FRISCHKNECHT",
+      "clube": "Benfica",
+      "tempo": "2:00.51",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Angela Guillen, MARTINEZ",
+      "clube": "Porto",
+      "tempo": "2:01.25",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Maria Gomes, NEVES",
+      "clube": "Braga",
+      "tempo": "2:01.54",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Ana Beatriz, VIEIRA",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "2:05.64",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Carolina Vizinho, CABRAL",
+      "clube": "Galitos / Bresimar",
+      "tempo": "2:06.23",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Alana Costa, MATIAS",
+      "clube": "Louzan Natacao/EFAPEL",
+      "tempo": "2:07.03",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "Maria Jardim, FIDALGO",
+      "clube": "Os Belenenses",
+      "tempo": "2:07.33",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Margarida Sobral, PIMENTA",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "2:08.17",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "Maria Luis, SA",
+      "clube": "Fluvial Portuense",
+      "tempo": "2:09.21",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Sara Sofia, ALVES",
+      "clube": "Palmela Desporto",
+      "tempo": "2:09.99",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Maria Manuel, BRAZ",
+      "clube": "Gcvr",
+      "tempo": "2:10.97",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Madalena Valente, MOREIRA",
+      "clube": "Colegio Efanor",
+      "tempo": "2:15.13",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "live.swimrankings.net/11008 · ResultList_15",
+    "em": "2026-12-19T22:40:00.000Z"
+   },
+   "4x100m Estilos": {
+    "linhas": [
+     {
+      "lugar": 1,
+      "nome": "Benfica 1",
+      "clube": "Benfica",
+      "tempo": "4:01.14",
+      "pts": 17.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 2,
+      "nome": "Sporting 1",
+      "clube": "Sporting",
+      "tempo": "4:06.94",
+      "pts": 15.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 3,
+      "nome": "Braga 1",
+      "clube": "Braga",
+      "tempo": "4:07.13",
+      "pts": 14.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 4,
+      "nome": "Sport Alges e Dafundo 1",
+      "clube": "Sport Alges e Dafundo",
+      "tempo": "4:09.93",
+      "pts": 13.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 5,
+      "nome": "Naval Do Funchal 1",
+      "clube": "Naval Do Funchal",
+      "tempo": "4:11.54",
+      "pts": 12.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 6,
+      "nome": "Porto 1",
+      "clube": "Porto",
+      "tempo": "4:15.66",
+      "pts": 11.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 7,
+      "nome": "Os Belenenses 1",
+      "clube": "Os Belenenses",
+      "tempo": "4:16.28",
+      "pts": 10.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 8,
+      "nome": "Condeixa Aqua Clube 1",
+      "clube": "Condeixa Aqua Clube",
+      "tempo": "4:19.79",
+      "pts": 9.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 9,
+      "nome": "Galitos / Bresimar 1",
+      "clube": "Galitos / Bresimar",
+      "tempo": "4:20.37",
+      "pts": 8.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 10,
+      "nome": "Colegio Efanor 1",
+      "clube": "Colegio Efanor",
+      "tempo": "4:22.52",
+      "pts": 7.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 11,
+      "nome": "ADRCCI Monte Maior 1",
+      "clube": "ADRCCI Monte Maior",
+      "tempo": "4:24.05",
+      "pts": 6.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 12,
+      "nome": "Palmela Desporto 1",
+      "clube": "Palmela Desporto",
+      "tempo": "4:24.93",
+      "pts": 5.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 13,
+      "nome": "FOCA Quinta Da Lixa - Cnf 1",
+      "clube": "FOCA Quinta Da Lixa - Cnf",
+      "tempo": "4:25.11",
+      "pts": 4.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 14,
+      "nome": "Louzan Natacao/EFAPEL 1",
+      "clube": "Louzan Natacao/EFAPEL",
+      "tempo": "4:25.86",
+      "pts": 3.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 15,
+      "nome": "Gcvr 1",
+      "clube": "Gcvr",
+      "tempo": "4:26.81",
+      "pts": 2.0,
+      "estado": "OK"
+     },
+     {
+      "lugar": 16,
+      "nome": "Fluvial Portuense 1",
+      "clube": "Fluvial Portuense",
+      "tempo": "4:30.00",
+      "pts": 1.0,
+      "estado": "OK"
+     }
+    ],
+    "fonte": "live.swimrankings.net/11008 · ResultList_17",
+    "em": "2026-12-19T22:40:00.000Z"
    }
   }
  }
