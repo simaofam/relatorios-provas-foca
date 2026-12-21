@@ -1,0 +1,461 @@
+{
+ "id": "2026-12-albufeira-nacional-clubes-1div",
+ "nome": "Campeonato Nacional de Clubes · 1.ª Divisão Femininos",
+ "local": "Albufeira",
+ "inicio": "2026-12-19",
+ "fim": "2026-12-20",
+ "piscina": 25,
+ "organizador": "FPN",
+ "tipo": "nacional",
+ "url": "https://live.swimrankings.net/11008/",
+ "fonte": "Resultados LXF (Splash Meet Manager, FPN, 20/12/2026)",
+ "estrutura": [
+  {
+   "grupo": "Absolutos",
+   "categorias": [
+    "Absolutos"
+   ]
+  }
+ ],
+ "equipa": {
+  "classificacao": 10,
+  "clubes": 16,
+  "pontos": 124.0,
+  "porSessao": {
+   "1": 42.0,
+   "2": 24.0,
+   "3": 15.0,
+   "4": 43.0
+  },
+  "tabela": [
+   {
+    "lugar": 1,
+    "clube": "Sport Lisboa e Benfica",
+    "pontos": 295.0
+   },
+   {
+    "lugar": 2,
+    "clube": "Sporting Clube de Portugal",
+    "pontos": 258.0
+   },
+   {
+    "lugar": 3,
+    "clube": "Sporting Clube de Braga",
+    "pontos": 221.0
+   },
+   {
+    "lugar": 4,
+    "clube": "Sport Alges e Dafundo",
+    "pontos": 210.0
+   },
+   {
+    "lugar": 5,
+    "clube": "Clube Naval Do Funchal",
+    "pontos": 209.0
+   },
+   {
+    "lugar": 6,
+    "clube": "Futebol Clube do Porto",
+    "pontos": 204.0
+   },
+   {
+    "lugar": 7,
+    "clube": "Condeixa Aqua Clube",
+    "pontos": 166.0
+   },
+   {
+    "lugar": 8,
+    "clube": "Clube dos Galitos / Bresimar",
+    "pontos": 162.0
+   },
+   {
+    "lugar": 9,
+    "clube": "Clube Futebol Os Belenenses",
+    "pontos": 149.0
+   },
+   {
+    "lugar": 10,
+    "clube": "Associação Desportiva Recreativa Cultural Colegio Integrado Monte Maior",
+    "pontos": 124.0
+   },
+   {
+    "lugar": 10,
+    "clube": "FOCA - Clube de Natacao de Felgueiras",
+    "pontos": 124.0
+   },
+   {
+    "lugar": 12,
+    "clube": "Louzan Natacao/EFAPEL",
+    "pontos": 121.0
+   },
+   {
+    "lugar": 13,
+    "clube": "Colegio Efanor",
+    "pontos": 118.0
+   },
+   {
+    "lugar": 14,
+    "clube": "Clube Fluvial Portuense",
+    "pontos": 96.0
+   },
+   {
+    "lugar": 15,
+    "clube": "Palmela Desporto, E.M.",
+    "pontos": 90.0
+   },
+   {
+    "lugar": 16,
+    "clube": "Ginasio Clube de Vila Real",
+    "pontos": 57.0
+   }
+  ],
+  "nota": "Pontos por prova: 1.º = 17; 2.º = 15; … 16.º = 1; DSQ = 0; empates repartem o lugar. Calculado a partir dos resultados oficiais (LXF). FOCA e Monte Maior empatados com 124 pontos (10.º ex aequo) — desempate a confirmar na classificação oficial final."
+ },
+ "resultados": [
+  {
+   "nprova": 1,
+   "prova": "400m Livres",
+   "genero": "F",
+   "nadador": "Francisca Soares Martins",
+   "ano": 2003,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "4:04.91",
+   "inscPiscina": 25,
+   "ref": "4:04.91",
+   "resultado": "4:05.43",
+   "estado": "OK",
+   "lugar": 1,
+   "sessao": 1,
+   "pontos": 825,
+   "ptsClube": 17
+  },
+  {
+   "nprova": 3,
+   "prova": "50m Mariposa",
+   "genero": "F",
+   "nadador": "Isilda Raquel Gomes",
+   "ano": 2011,
+   "escalao": "Juvenis",
+   "categoria": "Absolutos",
+   "insc": "29.65",
+   "inscPiscina": 25,
+   "ref": "29.65",
+   "resultado": "29.63",
+   "estado": "OK",
+   "lugar": 12,
+   "sessao": 1,
+   "pontos": 513,
+   "ptsClube": 5
+  },
+  {
+   "nprova": 5,
+   "prova": "100m Costas",
+   "genero": "F",
+   "nadador": "Maria João Ferreira",
+   "ano": 2006,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "1:06.33",
+   "inscPiscina": 25,
+   "ref": "1:06.33",
+   "resultado": "1:06.30",
+   "estado": "OK",
+   "lugar": 11,
+   "sessao": 1,
+   "pontos": 540,
+   "ptsClube": 6
+  },
+  {
+   "nprova": 7,
+   "prova": "200m Estilos",
+   "genero": "F",
+   "nadador": "Ana Beatriz Vieira",
+   "ano": 2007,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "2:24.69",
+   "inscPiscina": 25,
+   "ref": "2:24.69",
+   "resultado": "2:25.07",
+   "estado": "OK",
+   "lugar": 11,
+   "sessao": 1,
+   "pontos": 589,
+   "ptsClube": 6
+  },
+  {
+   "nprova": 11,
+   "prova": "200m Mariposa",
+   "genero": "F",
+   "nadador": "Francisca Soares Martins",
+   "ano": 2003,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "2:16.00",
+   "inscPiscina": 25,
+   "ref": "2:16.00",
+   "resultado": "2:13.40",
+   "estado": "OK",
+   "lugar": 7,
+   "sessao": 2,
+   "pontos": 715,
+   "ptsClube": 10
+  },
+  {
+   "nprova": 13,
+   "prova": "100m Bruços",
+   "genero": "F",
+   "nadador": "Laura Daniela Gomes",
+   "ano": 2012,
+   "escalao": "Juvenis",
+   "categoria": "Absolutos",
+   "insc": "1:19.34",
+   "inscPiscina": 25,
+   "ref": "1:19.34",
+   "resultado": "1:19.18",
+   "estado": "OK",
+   "lugar": 16,
+   "sessao": 2,
+   "pontos": 488,
+   "ptsClube": 1
+  },
+  {
+   "nprova": 15,
+   "prova": "200m Livres",
+   "genero": "F",
+   "nadador": "Ana Beatriz Vieira",
+   "ano": 2007,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "2:04.42",
+   "inscPiscina": 25,
+   "ref": "2:04.42",
+   "resultado": "2:05.64",
+   "estado": "OK",
+   "lugar": 8,
+   "sessao": 2,
+   "pontos": 659,
+   "ptsClube": 9
+  },
+  {
+   "nprova": 19,
+   "prova": "800m Livres",
+   "genero": "F",
+   "nadador": "Mariana Fernandes Cunha",
+   "ano": 2011,
+   "escalao": "Juvenis",
+   "categoria": "Absolutos",
+   "insc": "9:20.00",
+   "inscPiscina": 25,
+   "ref": "9:20.00",
+   "resultado": "9:32.16",
+   "estado": "OK",
+   "lugar": 13,
+   "sessao": 3,
+   "pontos": 568,
+   "ptsClube": 4
+  },
+  {
+   "nprova": 21,
+   "prova": "50m Livres",
+   "genero": "F",
+   "nadador": "Ana Beatriz Vieira",
+   "ano": 2007,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "26.91",
+   "inscPiscina": 25,
+   "ref": "26.91",
+   "resultado": "27.21",
+   "estado": "OK",
+   "lugar": 11,
+   "sessao": 3,
+   "pontos": 590,
+   "ptsClube": 6
+  },
+  {
+   "nprova": 23,
+   "prova": "200m Bruços",
+   "genero": "F",
+   "nadador": "Laura Daniela Gomes",
+   "ano": 2012,
+   "escalao": "Juvenis",
+   "categoria": "Absolutos",
+   "insc": "2:51.84",
+   "inscPiscina": 25,
+   "ref": "2:51.84",
+   "resultado": "2:52.15",
+   "estado": "OK",
+   "lugar": 16,
+   "sessao": 3,
+   "pontos": 455,
+   "ptsClube": 1
+  },
+  {
+   "nprova": 25,
+   "prova": "50m Costas",
+   "genero": "F",
+   "nadador": "Maria João Ferreira",
+   "ano": 2006,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "31.35",
+   "inscPiscina": 25,
+   "ref": "31.35",
+   "resultado": "31.54",
+   "estado": "OK",
+   "lugar": 15,
+   "sessao": 3,
+   "pontos": 511,
+   "ptsClube": 2
+  },
+  {
+   "nprova": 27,
+   "prova": "100m Mariposa",
+   "genero": "F",
+   "nadador": "Isilda Raquel Gomes",
+   "ano": 2011,
+   "escalao": "Juvenis",
+   "categoria": "Absolutos",
+   "insc": "1:06.54",
+   "inscPiscina": 25,
+   "ref": "1:06.54",
+   "resultado": "1:06.53",
+   "estado": "OK",
+   "lugar": 15,
+   "sessao": 3,
+   "pontos": 497,
+   "ptsClube": 2
+  },
+  {
+   "nprova": 29,
+   "prova": "400m Estilos",
+   "genero": "F",
+   "nadador": "Mariana Fernandes Cunha",
+   "ano": 2011,
+   "escalao": "Juvenis",
+   "categoria": "Absolutos",
+   "insc": "5:13.64",
+   "inscPiscina": 25,
+   "ref": "5:13.64",
+   "resultado": "5:12.13",
+   "estado": "OK",
+   "lugar": 9,
+   "sessao": 4,
+   "pontos": 548,
+   "ptsClube": 8
+  },
+  {
+   "nprova": 31,
+   "prova": "100m Livres",
+   "genero": "F",
+   "nadador": "Francisca Soares Martins",
+   "ano": 2003,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "54.83",
+   "inscPiscina": 25,
+   "ref": "54.83",
+   "resultado": "54.61",
+   "estado": "OK",
+   "lugar": 2,
+   "sessao": 4,
+   "pontos": 764,
+   "ptsClube": 15
+  },
+  {
+   "nprova": 33,
+   "prova": "200m Costas",
+   "genero": "F",
+   "nadador": "Maria João Ferreira",
+   "ano": 2006,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": "2:20.93",
+   "inscPiscina": 25,
+   "ref": "2:20.93",
+   "resultado": "2:23.23",
+   "estado": "OK",
+   "lugar": 9,
+   "sessao": 4,
+   "pontos": 549,
+   "ptsClube": 8
+  },
+  {
+   "nprova": 35,
+   "prova": "50m Bruços",
+   "genero": "F",
+   "nadador": "Beatriz Ribeiro Cunha",
+   "ano": 2001,
+   "escalao": "Seniores",
+   "categoria": "Absolutos",
+   "insc": null,
+   "inscPiscina": null,
+   "ref": null,
+   "resultado": "34.85",
+   "estado": "OK",
+   "lugar": 16,
+   "sessao": 4,
+   "pontos": 539,
+   "ptsClube": 1,
+   "obs": "Inscrita sem tempo (NT)"
+  }
+ ],
+ "estafetas": [
+  {
+   "nprova": 9,
+   "prova": "4x100m Livres",
+   "genero": "F",
+   "categoria": "Absolutos",
+   "equipa": "FOCA 1",
+   "lugar": 9,
+   "tempo": "3:55.41",
+   "estado": "OK",
+   "nadadores": [
+    "Ana Beatriz Vieira",
+    "Isilda Raquel Gomes",
+    "Mariana Fernandes Cunha",
+    "Francisca Soares Martins"
+   ],
+   "ptsClube": 8,
+   "insc": "3:55.02"
+  },
+  {
+   "nprova": 17,
+   "prova": "4x100m Estilos",
+   "genero": "F",
+   "categoria": "Absolutos",
+   "equipa": "FOCA 1",
+   "lugar": 13,
+   "tempo": "4:25.11",
+   "estado": "OK",
+   "nadadores": [
+    "Maria João Ferreira",
+    "Beatriz Ribeiro Cunha",
+    "Francisca Soares Martins",
+    "Ana Beatriz Vieira"
+   ],
+   "ptsClube": 4,
+   "insc": "4:25.60"
+  },
+  {
+   "nprova": 37,
+   "prova": "4x200m Livres",
+   "genero": "F",
+   "categoria": "Absolutos",
+   "equipa": "FOCA 1",
+   "lugar": 6,
+   "tempo": "8:23.04",
+   "estado": "OK",
+   "nadadores": [
+    "Ana Beatriz Vieira",
+    "Mariana Fernandes Cunha",
+    "Isilda Raquel Gomes",
+    "Francisca Soares Martins"
+   ],
+   "ptsClube": 11,
+   "insc": "8:22.13"
+  }
+ ]
+}
